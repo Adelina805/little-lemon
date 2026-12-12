@@ -7,7 +7,6 @@ import CartDrawer from '../cart/CartDrawer'
 import DemoCheckoutModal from '../cart/DemoCheckoutModal'
 import DemoOrderConfirm from '../cart/DemoOrderConfirm'
 import MobileCartBar from './MobileCartBar'
-import MobileReserveBar from './MobileReserveBar'
 import { useCart } from '../../context/CartContext'
 import { BOTTOM_BAR_HIDDEN_PATHS } from './navItems'
 import styles from './Layout.module.css'
@@ -23,11 +22,12 @@ function CartAnnouncer() {
 
 function BottomBarSpacer() {
   const { pathname } = useLocation()
+  const { count } = useCart()
   const hidden = BOTTOM_BAR_HIDDEN_PATHS.some((path) => pathname.startsWith(path))
 
-  // Reserve bar (empty cart) or cart bar (items) always needs mobile bottom space.
+  // Cart bar needs mobile bottom space when items are present.
   // Desktop hides sticky bars via CSS, so the spacer is width-gated in the module.
-  if (hidden) return null
+  if (hidden || count === 0) return null
 
   return <div className={styles.bottomSpacer} aria-hidden="true" />
 }
@@ -60,7 +60,6 @@ export default function Layout() {
       <CartDrawer />
       <DemoCheckoutModal />
       <MobileCartBar />
-      <MobileReserveBar />
     </div>
   )
 }

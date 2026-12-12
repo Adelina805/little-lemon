@@ -7,5 +7,5 @@ export const NAV_ITEMS = [
   { to: '/visit', label: 'Visit Us' },
 ]
 
-/** Paths where sticky bottom bars (reserve / cart) should be hidden. */
+/** Paths where the sticky cart bottom bar should be hidden. */
 export const BOTTOM_BAR_HIDDEN_PATHS = ['/reservations', '/confirmed']

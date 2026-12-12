@@ -39,7 +39,6 @@
   width: min(280px, 100%);
   height: auto;
   justify-self: end;
-  mix-blend-mode: multiply;
   display: block;
 }
 
