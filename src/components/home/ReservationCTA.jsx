@@ -7,7 +7,6 @@ export default function ReservationCTA() {
     <section className={styles.section} aria-labelledby="reserve-cta-title">
       <div className={`container-wide ${styles.inner}`}>
         <div className={styles.copy}>
-          <p className={styles.eyebrow}>Reservations</p>
           <h2 id="reserve-cta-title">Table for trouble?</h2>
           <p>
             You&apos;ve got good taste. And hopefully a table. Book dinner before the room turns

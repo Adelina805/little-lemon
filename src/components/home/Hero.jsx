@@ -22,10 +22,6 @@ export default function Hero() {
 
       <div className={`container-wide ${styles.content}`}>
         <div className={`${styles.copy} anim-stagger`}>
-          <p className={styles.location}>
-            <span className={styles.dot} aria-hidden="true" />
-            {restaurant.neighborhood} · Chicago
-          </p>
           <p className={`${styles.brand} neon-flicker`} id="hero-heading">
             LOUD LIME
           </p>

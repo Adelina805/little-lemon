@@ -35,7 +35,6 @@ export default function MenuPage() {
   return (
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
-        <p className="eyebrow">Menu</p>
         <h1 className="neon-flicker">Good taste. Bad influence.</h1>
         <p className="lede">
           A printed-menu energy crossed with a music zine. Filter by diet, search by craving, ignore

@@ -12,14 +12,6 @@
   align-items: center;
 }
 
-.eyebrow {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  margin-bottom: var(--space-3);
-}
-
 .copy h2 {
   font-size: clamp(3rem, 2rem + 5vw, 6rem);
   color: var(--accent-text);

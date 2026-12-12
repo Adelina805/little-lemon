@@ -32,7 +32,6 @@ export default function ConfirmedBooking() {
   return (
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
-        <p className="eyebrow">Confirmation</p>
         <h1 className="neon-flicker">You&apos;re on the list.</h1>
         <p className="lede">
           Your demo reservation is locked in for this browser session. Download a calendar file or

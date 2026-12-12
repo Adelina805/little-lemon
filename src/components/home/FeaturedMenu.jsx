@@ -12,7 +12,6 @@ export default function FeaturedMenu() {
     <section id="featured" className={`section ${styles.section}`} aria-labelledby="featured-title">
       <div className="container-wide">
         <SectionHeading
-          number="01 / Featured"
           title="Turn up the taste."
           description="Signature plates built for sharing — citrus-forward, Mediterranean-rooted, and a little too loud for a quiet night in."
         />

@@ -29,7 +29,6 @@ export default function AfterDarkPage() {
         />
         <div className={styles.heroOverlay} />
         <div className={`container ${styles.heroCopy}`}>
-          <p className="eyebrow">Nightlife</p>
           <h1 className="neon-flicker">When the kitchen gets louder.</h1>
           <p className="lede">
             Dinner stays. The volume rises. Recurring sessions, late plates, and a lounge built for

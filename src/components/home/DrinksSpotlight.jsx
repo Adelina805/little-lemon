@@ -8,7 +8,6 @@ export default function DrinksSpotlight() {
       <div className={`container-wide ${styles.grid}`}>
         <div>
           <SectionHeading
-            number="04 / Bar"
             title="Freshly squeezed. Questionably loud."
             description="Signature cocktails and zero-proof pours built around citrus, herbs, and a little static in the glass."
           />

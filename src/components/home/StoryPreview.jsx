@@ -21,7 +21,6 @@ export default function StoryPreview() {
         </div>
         <div>
           <SectionHeading
-            number="02 / Intro"
             title="A little louder after dark."
             description="We're Loud Lime. A Chicago kitchen with Mediterranean roots, a citrus obsession, and absolutely no interest in keeping the volume down. Come hungry, stay late, and leave with something worth talking about."
           />

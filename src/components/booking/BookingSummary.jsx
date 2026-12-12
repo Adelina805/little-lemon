@@ -10,7 +10,6 @@ export default function BookingSummary({ form }) {
 
   return (
     <aside className={styles.ticket} aria-label="Booking summary">
-      <p className={styles.eyebrow}>Your table ticket</p>
       <h2 className={styles.title}>Loud Lime</h2>
       <dl className={styles.meta}>
         <div>

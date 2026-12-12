@@ -12,7 +12,6 @@ export default function AboutPage() {
   return (
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
-        <p className="eyebrow">Our Story</p>
         <h1 className="neon-flicker">We were never good at being quiet.</h1>
         <p className="lede">
           Loud Lime started as a family table of Mediterranean recipes and grew into a Chicago

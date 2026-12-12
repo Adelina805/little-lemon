@@ -40,14 +40,6 @@ h3 {
   letter-spacing: 0.02em;
 }
 
-.eyebrow {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
 .lede {
   font-size: var(--text-lg);
   max-width: 38ch;

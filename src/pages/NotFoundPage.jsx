@@ -16,7 +16,6 @@ export default function NotFoundPage() {
         decorative={false}
         alt="Confused Loud Lime mascot"
       />
-      <p className="eyebrow">404</p>
       <h1 className="neon-flicker">You&apos;ve lost the plot.</h1>
       <p className="lede">This page got squeezed out of existence.</p>
       <div className={styles.actions}>
