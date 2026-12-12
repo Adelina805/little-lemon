@@ -1,0 +1,13 @@
+.confirm {
+  padding-block: var(--space-9);
+  display: grid;
+  gap: var(--space-4);
+  max-width: 40rem;
+}
+
+.orderItems {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  display: grid;
+  gap: var(--space-2);
+}

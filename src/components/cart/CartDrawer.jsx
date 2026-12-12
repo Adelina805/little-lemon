@@ -16,6 +16,7 @@ export default function CartDrawer() {
     setQuantity,
     removeItem,
     clearCart,
+    openCheckout,
   } = useCart()
   const closeRef = useRef(null)
 
@@ -54,7 +55,7 @@ export default function CartDrawer() {
         </div>
 
         {items.length === 0 ? (
-          <p className={styles.empty}>Your cart is empty. Add something loud from Order Online.</p>
+          <p className={styles.empty}>Your cart is empty. Add something loud from the menu.</p>
         ) : (
           <>
             <ul className={styles.list}>
@@ -71,13 +72,20 @@ export default function CartDrawer() {
               <p className={styles.subtotal}>
                 Subtotal <strong>{formatUSD(subtotalCents)}</strong>
               </p>
-              <Button to="/order" variant="primary" onClick={closeCart}>
+              <Button
+                type="button"
+                variant="primary"
+                onClick={() => {
+                  closeCart()
+                  openCheckout()
+                }}
+              >
                 Checkout demo
               </Button>
               <button type="button" className={styles.clear} onClick={clearCart}>
                 Clear cart
               </button>
-              <Link to="/order" onClick={closeCart} className={styles.link}>
+              <Link to="/menu" onClick={closeCart} className={styles.link}>
                 Continue browsing
               </Link>
             </div>

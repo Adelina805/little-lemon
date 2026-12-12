@@ -45,17 +45,25 @@
   display: flex;
   justify-content: space-between;
   gap: var(--space-3);
-  align-items: baseline;
+  align-items: flex-start;
 }
 
 .top h3 {
   font-size: var(--text-lg);
 }
 
-.top .price,
-.top p {
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.priceRow .price,
+.priceRow p {
   color: var(--accent);
   white-space: nowrap;
+  margin: 0;
 }
 
 .desc {
@@ -72,24 +80,70 @@
 }
 
 .add {
-  margin-top: var(--space-3);
+  display: inline-grid;
+  grid-auto-flow: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  width: 4.75rem;
+  height: 2rem;
+  flex-shrink: 0;
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 0.65rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent-text);
-  background: var(--accent);
-  padding: 0.55rem 0.85rem;
-  min-height: 40px;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  padding: 0;
 }
 
-.add:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
+.add:hover,
+.add:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.addLabel {
+  min-width: 2.4rem;
+  text-align: left;
+}
+
+.addPulse {
+  animation: menu-add-pulse 480ms var(--ease-snap);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background: var(--accent);
+}
+
+@keyframes menu-add-pulse {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .addPulse {
+    animation: none;
+  }
 }
 
 @media (max-width: 560px) {
   .item {
     grid-template-columns: 96px 1fr;
+  }
+
+  .add {
+    width: 2rem;
+  }
+
+  .addLabel {
+    display: none;
   }
 }

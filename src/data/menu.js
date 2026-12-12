@@ -359,3 +359,16 @@ export function filterMenuItems({
     return haystack.includes(q)
   })
 }
+
+export function groupFilteredMenuItems(items, categoryFilter = 'all', categories = MENU_CATEGORIES) {
+  if (categoryFilter !== 'all') {
+    const cat = categories.find((c) => c.id === categoryFilter)
+    return [{ id: categoryFilter, label: cat?.label || categoryFilter, items }]
+  }
+  return categories
+    .map((cat) => ({
+      ...cat,
+      items: items.filter((item) => item.category === cat.id),
+    }))
+    .filter((group) => group.items.length > 0)
+}

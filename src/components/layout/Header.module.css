@@ -87,6 +87,29 @@
   font-size: 0.65rem;
   display: grid;
   place-items: center;
+  transform-origin: center;
+}
+
+.badgePulse {
+  animation: cart-badge-pop 320ms var(--ease-snap);
+}
+
+@keyframes cart-badge-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.28);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badgePulse {
+    animation: none;
+  }
 }
 
 .menuToggle {

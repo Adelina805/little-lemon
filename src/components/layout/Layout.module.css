@@ -8,3 +8,15 @@
   flex: 1;
   outline: none;
 }
+
+.bottomSpacer {
+  display: none;
+}
+
+@media (max-width: 979px) {
+  .bottomSpacer {
+    display: block;
+    height: calc(48px + var(--space-3) * 2);
+    flex-shrink: 0;
+  }
+}

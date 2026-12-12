@@ -4,6 +4,10 @@
 
 Loud Lime is an original creative reinterpretation of Little Lemon for the Meta Front-End Developer Capstone. It preserves the course-required React reservation workflow while exploring an independent visual identity inspired by Chicago nightlife, Mediterranean street food, and underground music poster culture.
 
+## Writing rule
+
+**Do not use em dashes (—) in sentences.** Prefer commas, periods, colons, parentheses, or a short rewrite. This applies to UI copy, design docs, README text, and code comments.
+
 ## Target audience
 
 - Coursera peer reviewers evaluating reservation functionality, accessibility, and code quality
@@ -39,13 +43,13 @@ This persona is a design tool, not the result of conducted interviews.
 ## Sitemap
 
 - `/` Home
-- `/menu` Menu
+- `/menu` Menu (browse + demo ordering)
 - `/reservations` Booking
 - `/confirmed` Confirmation
 - `/after-dark` Nightlife
-- `/about` Our Story
+- `/about` About
 - `/visit` Visit Us / FAQ
-- `/order` Demo ordering
+- `/order` Redirects to `/menu`
 - `/*` Custom 404
 
 ## Wireframes

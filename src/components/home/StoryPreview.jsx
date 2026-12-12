@@ -28,7 +28,7 @@ export default function StoryPreview() {
             A little louder after dark
           </h2>
           <Button to="/about" variant="secondary">
-            Our Story
+            About
           </Button>
         </div>
       </div>

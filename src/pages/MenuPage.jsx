@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import MenuFilters from '../components/menu/MenuFilters'
 import MenuItem from '../components/menu/MenuItem'
-import { filterMenuItems, MENU_CATEGORIES } from '../data/menu'
+import { filterMenuItems, groupFilteredMenuItems } from '../data/menu'
 import styles from './MenuPage.module.css'
 
 const initialFilters = {
@@ -21,24 +21,18 @@ export default function MenuPage() {
 
   const items = useMemo(() => filterMenuItems(filters), [filters])
 
-  const grouped = useMemo(() => {
-    if (filters.category !== 'all') {
-      const cat = MENU_CATEGORIES.find((c) => c.id === filters.category)
-      return [{ id: filters.category, label: cat?.label || filters.category, items }]
-    }
-    return MENU_CATEGORIES.map((cat) => ({
-      ...cat,
-      items: items.filter((item) => item.category === cat.id),
-    })).filter((group) => group.items.length > 0)
-  }, [filters.category, items])
+  const grouped = useMemo(
+    () => groupFilteredMenuItems(items, filters.category),
+    [filters.category, items],
+  )
 
   return (
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
         <h1 className="neon-flicker">Good taste. Bad influence.</h1>
         <p className="lede">
-          A printed-menu energy crossed with a music zine. Filter by diet, search by craving, ignore
-          anyone who tells you to keep it down.
+          A printed-menu energy crossed with a music zine. Filter by diet, search by craving, or add
+          items for a simulated pickup. No payment, no pressure.
         </p>
       </div>
 

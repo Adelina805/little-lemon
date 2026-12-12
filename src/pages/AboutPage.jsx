@@ -6,7 +6,7 @@ import styles from './AboutPage.module.css'
 
 export default function AboutPage() {
   useEffect(() => {
-    document.title = 'Our Story · Loud Lime'
+    document.title = 'About · Loud Lime'
   }, [])
 
   return (

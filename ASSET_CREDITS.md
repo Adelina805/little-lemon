@@ -1,5 +1,9 @@
 # Asset credits
 
+## Writing rule
+
+**Do not use em dashes (—) in sentences.** Prefer commas, periods, colons, parentheses, or a short rewrite.
+
 Photography used in **Loud Lime** was downloaded locally from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license), which allows free use including commercial and non-commercial projects without permission.
 
 This project is an educational Meta Front-End Developer Capstone demonstration. Restaurant content is fictional.

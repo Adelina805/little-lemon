@@ -6,6 +6,10 @@ Loud Lime is an original creative reinterpretation of Little Lemon, developed fo
 
 > Educational / portfolio demo, not a real restaurant. Reservations and orders are simulated. No payments, emails, or live availability.
 
+## Writing rule
+
+**Do not use em dashes (—) in sentences.** Prefer commas, periods, colons, parentheses, or a short rewrite. This applies to UI copy, README text, docs, and code comments.
+
 ## Live site
 
 **Live site:** [https://adelina805.github.io/little-lemon/](https://adelina805.github.io/little-lemon/)
@@ -24,12 +28,12 @@ Add screenshots after local visual QA / deployment:
 ## Features
 
 - Immersive branded homepage (hero, featured dishes, After Dark preview, drinks, reservation CTA)
-- Full menu with search + dietary filters
+- Combined Menu with search, dietary filters, and inline demo ordering
 - Course-compatible table reservation system (`initializeTimes`, `updateTimes`, `fetchAPI`, `submitAPI`)
 - Confirmation ticket with `.ics` download and print
 - After Dark nightlife page with dynamic future event dates
-- Our Story + Visit Us (FAQ accordion, fictional West Loop context)
-- Demo Order Online cart (localStorage, no payments)
+- About + Visit Us (FAQ accordion, fictional West Loop context)
+- Demo cart (localStorage, no payments) with checkout from the global cart drawer
 - Custom 404 with confused lime mascot
 - Accessibility-minded markup and keyboard flows
 - Vitest + React Testing Library coverage for booking/core logic

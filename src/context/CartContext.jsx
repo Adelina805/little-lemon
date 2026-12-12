@@ -37,19 +37,37 @@ function loadCart() {
 export function CartProvider({ children }) {
   const [state, dispatch] = useReducer(cartReducer, undefined, loadCart)
   const [isOpen, setIsOpen] = useState(false)
+  const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
   const [lastOrder, setLastOrder] = useState(null)
+  const [announcement, setAnnouncement] = useState('')
 
   useEffect(() => {
     writeJSON(CART_STORAGE_KEY, { items: state.items })
   }, [state.items])
 
-  const addItem = useCallback((item, quantity = 1) => {
-    dispatch({ type: CART_ACTIONS.ADD, item, quantity })
+  const announce = useCallback((message) => {
+    setAnnouncement('')
+    // Retrigger polite live region for repeated identical messages
+    window.requestAnimationFrame(() => setAnnouncement(message))
   }, [])
 
-  const removeItem = useCallback((id) => {
-    dispatch({ type: CART_ACTIONS.REMOVE, id })
-  }, [])
+  const addItem = useCallback(
+    (item, quantity = 1) => {
+      if (!item?.available) return
+      dispatch({ type: CART_ACTIONS.ADD, item, quantity })
+      announce(`Added ${item.name} to cart`)
+    },
+    [announce],
+  )
+
+  const removeItem = useCallback(
+    (id) => {
+      const existing = state.items.find((entry) => entry.id === id)
+      dispatch({ type: CART_ACTIONS.REMOVE, id })
+      if (existing) announce(`Removed ${existing.name} from cart`)
+    },
+    [announce, state.items],
+  )
 
   const setQuantity = useCallback((id, quantity) => {
     dispatch({ type: CART_ACTIONS.SET_QTY, id, quantity })
@@ -57,6 +75,16 @@ export function CartProvider({ children }) {
 
   const clearCart = useCallback(() => {
     dispatch({ type: CART_ACTIONS.CLEAR })
+    announce('Cart cleared')
+  }, [announce])
+
+  const openCheckout = useCallback(() => {
+    setIsOpen(false)
+    setIsCheckoutOpen(true)
+  }, [])
+
+  const closeCheckout = useCallback(() => {
+    setIsCheckoutOpen(false)
   }, [])
 
   const placeDemoOrder = useCallback(
@@ -73,10 +101,16 @@ export function CartProvider({ children }) {
       setLastOrder(order)
       dispatch({ type: CART_ACTIONS.CLEAR })
       setIsOpen(false)
+      setIsCheckoutOpen(false)
+      announce(`Demo order ${order.id} placed`)
       return order
     },
-    [state.items],
+    [announce, state.items],
   )
+
+  const clearLastOrder = useCallback(() => {
+    setLastOrder(null)
+  }, [])
 
   const value = useMemo(
     () => ({
@@ -84,26 +118,35 @@ export function CartProvider({ children }) {
       count: getCartCount(state.items),
       subtotalCents: sumCents(state.items),
       isOpen,
+      isCheckoutOpen,
       lastOrder,
+      announcement,
       openCart: () => setIsOpen(true),
       closeCart: () => setIsOpen(false),
       toggleCart: () => setIsOpen((v) => !v),
+      openCheckout,
+      closeCheckout,
       addItem,
       removeItem,
       setQuantity,
       clearCart,
       placeDemoOrder,
-      clearLastOrder: () => setLastOrder(null),
+      clearLastOrder,
     }),
     [
       state.items,
       isOpen,
+      isCheckoutOpen,
       lastOrder,
+      announcement,
+      openCheckout,
+      closeCheckout,
       addItem,
       removeItem,
       setQuantity,
       clearCart,
       placeDemoOrder,
+      clearLastOrder,
     ],
   )
 

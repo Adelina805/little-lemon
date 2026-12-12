@@ -4,22 +4,16 @@ import { Menu, ShoppingBag } from 'lucide-react'
 import Logo from '../brand/Logo'
 import Button from '../ui/Button'
 import MobileNavigation from './MobileNavigation'
+import { NAV_ITEMS } from './navItems'
 import { useCart } from '../../context/CartContext'
 import styles from './Header.module.css'
-
-const NAV_ITEMS = [
-  { to: '/', label: 'Home', end: true },
-  { to: '/menu', label: 'Menu' },
-  { to: '/after-dark', label: 'After Dark' },
-  { to: '/about', label: 'Our Story' },
-  { to: '/visit', label: 'Visit Us' },
-  { to: '/order', label: 'Order Online' },
-]
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [badgePulse, setBadgePulse] = useState(false)
   const toggleRef = useRef(null)
+  const prevCountRef = useRef(null)
   const { count, openCart } = useCart()
   const location = useLocation()
   const navId = useId()
@@ -34,6 +28,23 @@ export default function Header() {
   useEffect(() => {
     setMobileOpen(false)
   }, [location.pathname])
+
+  useEffect(() => {
+    if (prevCountRef.current === null) {
+      prevCountRef.current = count
+      return undefined
+    }
+    if (prevCountRef.current === count) return undefined
+    prevCountRef.current = count
+    if (count === 0) return undefined
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (reduceMotion) return undefined
+
+    setBadgePulse(true)
+    const timer = window.setTimeout(() => setBadgePulse(false), 320)
+    return () => window.clearTimeout(timer)
+  }, [count])
 
   return (
     <>
@@ -64,7 +75,11 @@ export default function Header() {
               aria-label={`Open cart, ${count} items`}
             >
               <ShoppingBag size={18} aria-hidden="true" />
-              {count > 0 ? <span className={styles.badge}>{count}</span> : null}
+              {count > 0 ? (
+                <span className={`${styles.badge} ${badgePulse ? styles.badgePulse : ''}`}>
+                  {count}
+                </span>
+              ) : null}
             </button>
             <Button to="/reservations" className={styles.reserveDesktop} variant="primary">
               Reserve a Table

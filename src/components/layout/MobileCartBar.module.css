@@ -1,0 +1,38 @@
+.bar {
+  display: none;
+}
+
+@media (max-width: 979px) {
+  .bar {
+    display: block;
+    position: sticky;
+    bottom: 0;
+    z-index: calc(var(--z-header) - 1);
+    padding: var(--space-3);
+    background: linear-gradient(transparent, rgba(9, 11, 9, 0.92) 30%);
+    pointer-events: none;
+  }
+
+  .btn {
+    width: 100%;
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    min-height: 48px;
+    padding: 0.75rem 1rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    background: var(--accent);
+    border: none;
+    box-shadow: var(--shadow-neon);
+  }
+
+  .total {
+    font-variant-numeric: tabular-nums;
+  }
+}

@@ -2,16 +2,8 @@ import { Link } from 'react-router-dom'
 import Logo from '../brand/Logo'
 import Button from '../ui/Button'
 import { restaurant } from '../../data/restaurant'
+import { NAV_ITEMS } from './navItems'
 import styles from './Footer.module.css'
-
-const LINKS = [
-  { to: '/menu', label: 'Menu' },
-  { to: '/after-dark', label: 'After Dark' },
-  { to: '/about', label: 'Our Story' },
-  { to: '/visit', label: 'Visit Us' },
-  { to: '/order', label: 'Order Online' },
-  { to: '/reservations', label: 'Reservations' },
-]
 
 export default function Footer() {
   return (
@@ -31,7 +23,7 @@ export default function Footer() {
         <div>
           <h2 className={styles.heading}>Navigate</h2>
           <ul className={styles.list}>
-            {LINKS.map((link) => (
+            {NAV_ITEMS.map((link) => (
               <li key={link.to}>
                 <Link to={link.to}>{link.label}</Link>
               </li>

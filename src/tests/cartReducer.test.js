@@ -59,4 +59,12 @@ describe('cartReducer', () => {
     const state = cartReducer(initialCartState, { type: CART_ACTIONS.HYDRATE, payload: { items: null } })
     expect(state).toEqual(initialCartState)
   })
+
+  it('ignores unavailable items on ADD', () => {
+    const state = cartReducer(initialCartState, {
+      type: CART_ACTIONS.ADD,
+      item: { ...sample, available: false },
+    })
+    expect(state.items).toHaveLength(0)
+  })
 })
