@@ -112,7 +112,14 @@
 }
 
 .neon-flicker {
-  animation: neon-flicker 2.8s linear 1;
+  animation: neon-flicker 2.8s linear infinite;
+}
+
+/* Keep fade-up and neon flicker both running when staggered in */
+.anim-stagger > .neon-flicker {
+  animation:
+    fade-up var(--duration-slow) var(--ease-out) both,
+    neon-flicker 2.8s linear infinite;
 }
 
 .ticket-reveal {
@@ -123,6 +130,7 @@
   .anim-fade-up,
   .anim-fade-in,
   .anim-stagger > *,
+  .anim-stagger > .neon-flicker,
   .mascot-wiggle:hover,
   .neon-flicker,
   .ticket-reveal {

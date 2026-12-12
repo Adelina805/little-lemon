@@ -17,7 +17,7 @@ export default function BookingPage() {
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
         <p className="eyebrow">Reservations · {restaurant.timezoneLabel}</p>
-        <h1>You bring the crew. We&apos;ll bring the noise.</h1>
+        <h1 className="neon-flicker">You bring the crew. We&apos;ll bring the noise.</h1>
         <p className="lede">
           Pick a date, grab an open time, and lock in your table. Availability changes by day —
           powered by the course-compatible booking API (deterministic demo data).

@@ -66,7 +66,7 @@ export default function ContactPage() {
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
         <p className="eyebrow">Visit Us</p>
-        <h1>Find the noise.</h1>
+        <h1 className="neon-flicker">Find the noise.</h1>
         <p className="lede">
           A fictional West Loop / Fulton Market destination. Hours, transit notes, and FAQs for the
           Loud Lime demo experience.

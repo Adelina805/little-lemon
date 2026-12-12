@@ -65,7 +65,7 @@ export default function OrderPage() {
     return (
       <div className={`page container ${styles.confirm}`}>
         <p className="eyebrow">Demo order</p>
-        <h1>Order received (demo).</h1>
+        <h1 className="neon-flicker">Order received (demo).</h1>
         <p className="lede">
           Reference {lastOrder.id}. Subtotal {formatUSD(lastOrder.subtotalCents)}. No payment was
           processed and no food will be prepared.
@@ -88,7 +88,7 @@ export default function OrderPage() {
     <div className={`page ${styles.page}`}>
       <div className={`container ${styles.hero}`}>
         <p className="eyebrow">Order Online</p>
-        <h1>Pickup only. Payment never.</h1>
+        <h1 className="neon-flicker">Pickup only. Payment never.</h1>
         <p className="lede">
           Browse the menu, build a cart, and run a simulated pickup checkout. This is a front-end
           demonstration — not a real ordering system.
