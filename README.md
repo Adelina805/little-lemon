@@ -16,6 +16,26 @@ Loud Lime is an original creative reinterpretation of Little Lemon, developed fo
 
 Verified after successful GitHub Actions deployment (lint + tests + build + Pages).
 
+## Routes
+
+HashRouter links for every screen (and redirects). Local: `http://localhost:5173/#/...`
+
+| Page | Live link |
+| --- | --- |
+| Home | [/#/](https://adelina805.github.io/little-lemon/#/) |
+| Menu | [/#/menu](https://adelina805.github.io/little-lemon/#/menu) |
+| Reservations | [/#/reservations](https://adelina805.github.io/little-lemon/#/reservations) |
+| Confirmation | [/#/confirmed](https://adelina805.github.io/little-lemon/#/confirmed) |
+| Order received | [/#/order-received](https://adelina805.github.io/little-lemon/#/order-received) |
+| After Dark | [/#/after-dark](https://adelina805.github.io/little-lemon/#/after-dark) |
+| About Us | [/#/about](https://adelina805.github.io/little-lemon/#/about) |
+| About · Visit | [/#/about?section=visit](https://adelina805.github.io/little-lemon/#/about?section=visit) |
+| About · FAQ | [/#/about?section=faq](https://adelina805.github.io/little-lemon/#/about?section=faq) |
+| 404 | [/#/not-a-page](https://adelina805.github.io/little-lemon/#/not-a-page) |
+| Redirect: booking → reservations | [/#/booking](https://adelina805.github.io/little-lemon/#/booking) |
+| Redirect: visit → about visit | [/#/visit](https://adelina805.github.io/little-lemon/#/visit) |
+| Redirect: order → menu | [/#/order](https://adelina805.github.io/little-lemon/#/order) |
+
 ## Screenshots
 
 Add screenshots after local visual QA / deployment:
