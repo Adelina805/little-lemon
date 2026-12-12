@@ -1,0 +1,40 @@
+.page {
+  padding-bottom: var(--space-9);
+}
+
+.hero {
+  padding-block: var(--space-7) var(--space-5);
+}
+
+.hero h1 {
+  max-width: 16ch;
+  margin-bottom: var(--space-4);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.8fr);
+  gap: var(--space-7);
+  align-items: start;
+}
+
+.side {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.mascot {
+  width: min(220px, 70%);
+  margin-inline: auto;
+  opacity: 0.95;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mascot {
+    display: none;
+  }
+}

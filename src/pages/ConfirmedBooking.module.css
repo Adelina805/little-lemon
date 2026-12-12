@@ -1,0 +1,45 @@
+.page {
+  padding-bottom: var(--space-9);
+}
+
+.hero {
+  padding-block: var(--space-7) var(--space-5);
+  text-align: center;
+}
+
+.hero h1,
+.hero .lede,
+.hero .eyebrow {
+  margin-inline: auto;
+}
+
+.hero .lede {
+  max-width: 42ch;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.empty {
+  padding-block: var(--space-9);
+}
+
+.empty :global(.empty-state) {
+  text-align: center;
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+@media print {
+  .actions {
+    display: none;
+  }
+}
