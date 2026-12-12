@@ -57,8 +57,8 @@
   --radius-md: 4px;
   --radius-lg: 8px;
 
+  --z-atmosphere: 50;
   --z-header: 100;
-  --z-atmosphere: 150;
   --z-overlay: 200;
   --z-modal: 300;
   --z-toast: 400;

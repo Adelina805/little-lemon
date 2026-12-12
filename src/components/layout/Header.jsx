@@ -9,7 +9,6 @@ import { useCart } from '../../context/CartContext'
 import styles from './Header.module.css'
 
 export default function Header() {
-  const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [badgePulse, setBadgePulse] = useState(false)
   const toggleRef = useRef(null)
@@ -17,13 +16,6 @@ export default function Header() {
   const { count, openCart } = useCart()
   const location = useLocation()
   const navId = useId()
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
 
   useEffect(() => {
     setMobileOpen(false)
@@ -48,10 +40,7 @@ export default function Header() {
 
   return (
     <>
-      <header
-        data-site-header
-        className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}
-      >
+      <header data-site-header className={styles.header}>
         <div className={styles.inner}>
           <Logo />
           <nav className={styles.nav} aria-label="Primary">

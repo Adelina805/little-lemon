@@ -5,17 +5,9 @@
   height: var(--header-height);
   display: flex;
   align-items: center;
-  background: rgba(9, 11, 9, 0.72);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid transparent;
-  transition:
-    background var(--duration) var(--ease-out),
-    border-color var(--duration) var(--ease-out);
-}
-
-.scrolled {
   background: rgba(9, 11, 9, 0.94);
-  border-bottom-color: var(--color-border);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .inner {
