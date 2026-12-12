@@ -8,7 +8,6 @@ export default function MenuFilters({
   vegan,
   glutenFree,
   onChange,
-  onClear,
 }) {
   return (
     <div className={styles.filters}>
@@ -74,9 +73,6 @@ export default function MenuFilters({
           />
           Gluten-free
         </label>
-        <button type="button" className={styles.clear} onClick={onClear}>
-          Clear filters
-        </button>
       </div>
     </div>
   )

@@ -40,7 +40,6 @@ export default function MenuPage() {
         <MenuFilters
           {...filters}
           onChange={(patch) => setFilters((prev) => ({ ...prev, ...patch }))}
-          onClear={() => setFilters(initialFilters)}
         />
 
         {items.length === 0 ? (

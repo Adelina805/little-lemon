@@ -62,11 +62,3 @@
   height: 18px;
   accent-color: var(--accent);
 }
-
-.clear {
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
