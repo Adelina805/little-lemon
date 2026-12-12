@@ -67,7 +67,7 @@ export default function MenuPage() {
         </div>
       </div>
 
-      <ReservationCTA title="Good taste needs a table." titleId="menu-cta-title">
+      <ReservationCTA title="Taste needs a table." titleId="menu-cta-title">
         Cravings locked in? Book dinner and taste it in the room before After Dark takes over.
       </ReservationCTA>
     </>
