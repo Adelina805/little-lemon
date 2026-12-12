@@ -13,7 +13,7 @@ export function buildReservationICS(booking) {
   const endDate = new Date(Date.UTC(y, m - 1, d, hh, mm + 90))
   const end = `${endDate.getUTCFullYear()}${String(endDate.getUTCMonth() + 1).padStart(2, '0')}${String(endDate.getUTCDate()).padStart(2, '0')}T${String(endDate.getUTCHours()).padStart(2, '0')}${String(endDate.getUTCMinutes()).padStart(2, '0')}00`
 
-  const summary = `Loud Lime reservation — ${booking.firstName} ${booking.lastName}`
+  const summary = `Loud Lime reservation: ${booking.firstName} ${booking.lastName}`
   const description = [
     `Demo reservation at Loud Lime (educational project).`,
     `Guests: ${booking.guests}`,
@@ -36,7 +36,7 @@ export function buildReservationICS(booking) {
     `DTEND;TZID=${restaurant.timezone}:${end}`,
     `SUMMARY:${escapeICS(summary)}`,
     `DESCRIPTION:${escapeICS(description)}`,
-    `LOCATION:${escapeICS('Loud Lime — West Loop / Fulton Market, Chicago (fictional)')}`,
+    `LOCATION:${escapeICS('Loud Lime, West Loop / Fulton Market, Chicago (fictional)')}`,
     'END:VEVENT',
     'END:VCALENDAR',
   ]

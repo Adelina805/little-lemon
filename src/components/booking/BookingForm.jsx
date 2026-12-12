@@ -102,7 +102,7 @@ export default function BookingForm() {
               }
             />
             <p id={`${formId}-guests-hint`} className="field-hint">
-              Parties larger than {restaurant.maxOnlineGuests} — see private events on Visit Us.
+              Parties larger than {restaurant.maxOnlineGuests}: see private events on Visit Us.
             </p>
             {Number(form.guests) > restaurant.maxOnlineGuests ? (
               <p className="field-error" role="status">
@@ -250,7 +250,7 @@ export default function BookingForm() {
               }
             />
             <p id={`${formId}-email-hint`} className="field-hint">
-              Demo only — no confirmation email is sent.
+              Demo only. No confirmation email is sent.
             </p>
             {errors.email ? (
               <p id={`${formId}-email-error`} className="field-error">

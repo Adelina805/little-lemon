@@ -12,7 +12,7 @@ export default function TimeSlots({
   if (!times.length) {
     return (
       <p className={styles.empty} role="status">
-        No reservation times are available for this date. Try another day — some
+        No reservation times are available for this date. Try another day. Some
         dates intentionally show empty availability in this demo API.
       </p>
     )

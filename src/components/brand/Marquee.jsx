@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import styles from './Marquee.module.css'
 
 export default function Marquee({
-  text = 'CHICAGO, TURN IT UP — DINNER • DRINKS • AFTER DARK',
+  text = 'CHICAGO, TURN IT UP - DINNER • DRINKS • AFTER DARK',
 }) {
   const [paused, setPaused] = useState(false)
   const reduceMotion = useRef(false)

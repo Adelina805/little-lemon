@@ -59,7 +59,7 @@ export default function ReservationTicket({ booking }) {
           <span key={i} style={{ width: `${(i % 3) + 1}px` }} />
         ))}
       </div>
-      <p className={styles.demo}>Demonstration reservation — no email was sent.</p>
+      <p className={styles.demo}>Demonstration reservation. No email was sent.</p>
     </article>
   )
 }

@@ -72,7 +72,7 @@ export default function OrderPage() {
         <ul className={styles.orderItems}>
           {lastOrder.items.map((item) => (
             <li key={item.id}>
-              {item.quantity}× {item.name} — {formatUSD(item.priceCents * item.quantity)}
+              {item.quantity}× {item.name} - {formatUSD(item.priceCents * item.quantity)}
             </li>
           ))}
         </ul>
@@ -89,7 +89,7 @@ export default function OrderPage() {
         <h1 className="neon-flicker">Pickup only. Payment never.</h1>
         <p className="lede">
           Browse the menu, build a cart, and run a simulated pickup checkout. This is a front-end
-          demonstration — not a real ordering system.
+          demonstration, not a real ordering system.
         </p>
         <div className={styles.cartSummary}>
           <p>

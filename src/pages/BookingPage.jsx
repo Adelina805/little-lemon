@@ -3,7 +3,6 @@ import BookingForm from '../components/booking/BookingForm'
 import BookingSummary from '../components/booking/BookingSummary'
 import LimeMascot from '../components/brand/LimeMascot'
 import { useBooking } from '../context/BookingContext'
-import { restaurant } from '../data/restaurant'
 import styles from './BookingPage.module.css'
 
 export default function BookingPage() {
@@ -18,10 +17,9 @@ export default function BookingPage() {
       <div className={`container ${styles.hero}`}>
         <h1 className="neon-flicker">You bring the crew. We&apos;ll bring the noise.</h1>
         <p className="lede">
-          Pick a date, grab an open time, and lock in your table. Availability changes by day —
+          Pick a date, grab an open time, and lock in your table. Availability changes by day,
           powered by the course-compatible booking API (deterministic demo data).
         </p>
-        <p className="demo-banner">{restaurant.demoDisclaimer}</p>
       </div>
 
       <div className={`container ${styles.layout}`}>

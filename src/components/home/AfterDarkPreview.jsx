@@ -11,7 +11,7 @@ export default function AfterDarkPreview() {
       <div className="container-wide">
         <SectionHeading
           title="When the kitchen gets louder."
-          description="Dinner turns into a social lounge — house music, guest DJs, and late-night bites."
+          description="Dinner turns into a social lounge: house music, guest DJs, and late-night bites."
         />
         <h2 id="after-dark-preview" className="sr-only">
           After Dark preview

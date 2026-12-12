@@ -55,7 +55,7 @@ export function BookingProvider({ children }) {
         const next = { ...prev, [name]: value }
         if (name === 'date') {
           dispatchTimes(createUpdateTimesAction(value))
-          // Clear time when date changes — availability may no longer include it
+          // Clear time when date changes; availability may no longer include it
           next.time = ''
         }
         return next
@@ -112,7 +112,7 @@ export function BookingProvider({ children }) {
         const success = submitAPI(payload)
         if (!success) {
           setSubmitError(
-            "We couldn't complete your reservation. Your details are still here — please try again.",
+            "We couldn't complete your reservation. Your details are still here. Please try again.",
           )
           return false
         }
@@ -130,14 +130,14 @@ export function BookingProvider({ children }) {
           createdAt: new Date().toISOString(),
         }
 
-        // Session-scoped only — avoid persisting personal contact details in localStorage
+        // Session-scoped only; avoid persisting personal contact details in localStorage
         writeSessionJSON(CONFIRMATION_STORAGE_KEY, record)
         setConfirmation(record)
         navigate('/confirmed')
         return true
       } catch {
         setSubmitError(
-          "We couldn't complete your reservation. Your details are still here — please try again.",
+          "We couldn't complete your reservation. Your details are still here. Please try again.",
         )
         return false
       } finally {

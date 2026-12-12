@@ -13,7 +13,7 @@ export default function FeaturedMenu() {
       <div className="container-wide">
         <SectionHeading
           title="Turn up the taste."
-          description="Signature plates built for sharing — citrus-forward, Mediterranean-rooted, and a little too loud for a quiet night in."
+          description="Signature plates built for sharing: citrus-forward, Mediterranean-rooted, and a little too loud for a quiet night in."
         />
         <div className={styles.grid}>
           {items.map((item, index) => (

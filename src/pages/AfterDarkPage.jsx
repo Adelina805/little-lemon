@@ -38,11 +38,6 @@ export default function AfterDarkPage() {
       </section>
 
       <div className={`container ${styles.content}`}>
-        <p className="demo-banner">
-          Events are fictional recurring demos with dynamic future dates. There is no real ticket
-          purchase or live availability system.
-        </p>
-
         <div className={styles.filters} role="toolbar" aria-label="Filter events by genre">
           {genres.map((g) => (
             <button

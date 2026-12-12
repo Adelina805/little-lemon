@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Loud Lime — Meta Front-End Developer Capstone: Restaurant Reservation Experience",
+  "description": "Loud Lime: Meta Front-End Developer Capstone: Restaurant Reservation Experience",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

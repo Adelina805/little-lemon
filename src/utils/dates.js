@@ -80,7 +80,7 @@ export function formatTime12h(time24) {
 }
 
 /**
- * Current HH:MM in Chicago — used to filter elapsed slots on the current day.
+ * Current HH:MM in Chicago; used to filter elapsed slots on the current day.
  */
 export function getNowTime24InChicago() {
   const parts = new Intl.DateTimeFormat('en-GB', {
@@ -91,7 +91,7 @@ export function getNowTime24InChicago() {
   }).formatToParts(new Date())
   const hour = parts.find((p) => p.type === 'hour')?.value ?? '00'
   const minute = parts.find((p) => p.type === 'minute')?.value ?? '00'
-  // en-GB can return "24" for midnight in some engines — normalize
+  // en-GB can return "24" for midnight in some engines; normalize
   const h = hour === '24' ? '00' : hour
   return `${h}:${minute}`
 }

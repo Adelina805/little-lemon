@@ -4,9 +4,9 @@ import styles from './BookingSummary.module.css'
 
 export default function BookingSummary({ form }) {
   const occasion =
-    occasionOptions.find((o) => o.value === form.occasion)?.label || '—'
+    occasionOptions.find((o) => o.value === form.occasion)?.label || '-'
   const seating =
-    seatingOptions.find((s) => s.value === form.seating)?.label || '—'
+    seatingOptions.find((s) => s.value === form.seating)?.label || '-'
 
   return (
     <aside className={styles.ticket} aria-label="Booking summary">
@@ -22,7 +22,7 @@ export default function BookingSummary({ form }) {
         </div>
         <div>
           <dt>Guests</dt>
-          <dd>{form.guests || '—'}</dd>
+          <dd>{form.guests || '-'}</dd>
         </div>
         <div>
           <dt>Occasion</dt>

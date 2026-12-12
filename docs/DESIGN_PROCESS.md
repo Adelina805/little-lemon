@@ -1,4 +1,4 @@
-# Loud Lime — UX/UI design process
+# Loud Lime: UX/UI design process
 
 ## Project overview
 
@@ -66,13 +66,13 @@ Midnight black surfaces with acid lime as the dominant accent and hot pink used 
 
 ### Typography
 
-- **Anton** — poster-scale display headings
-- **Space Grotesk** — body and UI
-- **Space Mono** — prices, labels, ticket metadata
+- **Anton**: poster-scale display headings
+- **Space Grotesk**: body and UI
+- **Space Mono**: prices, labels, ticket metadata
 
 ### Components
 
-Custom buttons, filters, time-slot radios, accordion FAQ, ticket summary, cart drawer, and mascot variants. No large UI kit — components stay brand-specific.
+Custom buttons, filters, time-slot radios, accordion FAQ, ticket summary, cart drawer, and mascot variants. No large UI kit; components stay brand-specific.
 
 ## Accessibility considerations
 

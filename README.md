@@ -4,7 +4,7 @@
 
 Loud Lime is an original creative reinterpretation of Little Lemon, developed for the Meta Front-End Developer Capstone. It preserves the course's required React reservation workflow while exploring an independent visual identity inspired by Chicago nightlife.
 
-> Educational / portfolio demo — not a real restaurant. Reservations and orders are simulated. No payments, emails, or live availability.
+> Educational / portfolio demo, not a real restaurant. Reservations and orders are simulated. No payments, emails, or live availability.
 
 ## Live site
 
@@ -99,7 +99,7 @@ The official Coursera `fetchAPI`/`submitAPI` browser script was not present in t
 - Labeled inputs, `aria-invalid`, `aria-describedby`, alert summaries
 - Keyboard support for nav drawer, cart drawer, accordion, time radios
 - Reduced-motion support for marquee/entrance animations
-- Self-evaluated against WCAG 2.2 AA goals (not a formal audit) — see `docs/DESIGN_PROCESS.md`
+- Self-evaluated against WCAG 2.2 AA goals (not a formal audit). See `docs/DESIGN_PROCESS.md`
 
 ## UX/UI process
 
@@ -140,4 +140,4 @@ See [`ASSET_CREDITS.md`](ASSET_CREDITS.md).
 
 ## Suggested Coursera submission title
 
-**Loud Lime — Meta Front-End Developer Capstone: Restaurant Reservation Experience**
+**Loud Lime: Meta Front-End Developer Capstone: Restaurant Reservation Experience**

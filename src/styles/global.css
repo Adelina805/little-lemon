@@ -176,17 +176,6 @@ body::before {
   margin-bottom: var(--space-4);
 }
 
-.demo-banner {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  border: 1px dashed var(--color-border);
-  padding: var(--space-3) var(--space-4);
-  margin-bottom: var(--space-5);
-}
-
 .form-grid {
   display: grid;
   gap: var(--space-5);

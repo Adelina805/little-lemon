@@ -7,7 +7,7 @@ export const BOOKING_ACTIONS = {
 }
 
 /**
- * initializeTimes — course-required initializer.
+ * initializeTimes: course-required initializer.
  * Seeds available times for the current valid reservation date via fetchAPI.
  * If today has no remaining slots (evening / empty mock day), advance to the next
  * date within a short window that still has availability.
@@ -35,7 +35,7 @@ export function initializeTimes(date = getTodayISO()) {
 }
 
 /**
- * updateTimes — pure reducer for available booking times.
+ * updateTimes: pure reducer for available booking times.
  * Responds to date changes; preserves state for unsupported actions.
  */
 export function updateTimes(state, action) {

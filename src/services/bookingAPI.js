@@ -60,7 +60,7 @@ export function fetchAPI(date) {
 
   const seed = dateSeed(iso)
 
-  // Roughly 1 in 13 future-pattern dates has no availability — useful for empty-state demos.
+  // Roughly 1 in 13 future-pattern dates has no availability; useful for empty-state demos.
   // Skip the "forced empty" pattern for "today" so evening visitors still see remaining slots when any exist.
   const today = getTodayISO()
   if (iso !== today && seed % 13 === 0) return []
@@ -112,7 +112,7 @@ export function submitAPI(formData) {
     return false
   }
 
-  // Minimal shape check — detailed validation happens in the form layer.
+  // Minimal shape check; detailed validation happens in the form layer.
   if (!formData.date || !formData.time || !formData.firstName || !formData.email) {
     return false
   }

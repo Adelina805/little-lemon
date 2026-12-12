@@ -24,7 +24,7 @@ const FAQ = [
   {
     question: 'Do you have vegetarian and vegan options?',
     answer:
-      'Yes — look for dietary tags on the menu. Filters on the Menu page make them easy to find.',
+      'Yes. Look for dietary tags on the menu. Filters on the Menu page make them easy to find.',
   },
   {
     question: 'Can I communicate dietary requirements?',
@@ -39,7 +39,7 @@ const FAQ = [
   {
     question: 'Is there a dress code?',
     answer:
-      'Come as you are — stylish casual fits the room. No formal dress code.',
+      'Come as you are. Stylish casual fits the room. No formal dress code.',
   },
   {
     question: 'Is the restaurant accessible?',
@@ -48,7 +48,7 @@ const FAQ = [
   {
     question: 'Can I book a private event?',
     answer:
-      'Yes for fictional demo purposes. Email hello@loudlime.demo — this address does not receive real messages.',
+      'Yes for fictional demo purposes. Email hello@loudlime.demo. This address does not receive real messages.',
   },
   {
     question: 'Can I change my reservation?',
@@ -83,7 +83,7 @@ export default function ContactPage() {
           <figure className={styles.map}>
             <img
               src={siteImages.chicagoNight}
-              alt="Chicago city skyline at night — West Loop / Fulton Market area atmosphere"
+              alt="Chicago city skyline at night, West Loop / Fulton Market area atmosphere"
               width={1400}
               height={933}
               loading="lazy"
@@ -128,7 +128,7 @@ export default function ContactPage() {
           <h2>Private events</h2>
           <p>
             Groups larger than {restaurant.maxOnlineGuests} or full buyouts: {restaurant.email} /
-            {restaurant.phone}. Demo contact only — messages are not delivered.
+            {restaurant.phone}. Demo contact only. Messages are not delivered.
           </p>
         </section>
       </div>

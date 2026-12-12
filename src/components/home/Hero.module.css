@@ -72,16 +72,6 @@
   margin-bottom: var(--space-5);
 }
 
-.annotation {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  transform: rotate(-2deg);
-  display: inline-block;
-}
-
 .mascotWrap {
   position: relative;
   justify-self: end;

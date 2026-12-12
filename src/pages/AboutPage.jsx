@@ -33,12 +33,12 @@ export default function AboutPage() {
         <p>
           Mario and Adrian built Loud Lime around what they already loved: citrus-bright Mediterranean
           cooking, warehouse rooms that feel alive, and music loud enough to make a weeknight feel like
-          an occasion. The kitchen keeps dinner service sharp. After dark, the room opens up — house
+          an occasion. The kitchen keeps dinner service sharp. After dark, the room opens up: house
           sets, guest DJs, late bites, and the good kind of chaos.
         </p>
         <p>
           Everything on this site is fictional and educational. The founders, menu, and events are a
-          creative reinterpretation of Little Lemon for the Meta Front-End Developer Capstone — not a
+          creative reinterpretation of Little Lemon for the Meta Front-End Developer Capstone, not a
           real restaurant history.
         </p>
       </div>
@@ -60,13 +60,13 @@ export default function AboutPage() {
         <div>
           <h2 id="philosophy-title">Culinary philosophy</h2>
           <p>
-            Bold citrus, char, herbs, and shareable plates. We cook like the night might get longer —
+            Bold citrus, char, herbs, and shareable plates. We cook like the night might get longer:
             fresh enough for dinner, sturdy enough for last call.
           </p>
           <h3>Sourcing</h3>
           <p>
             Produce-forward, Mediterranean pantry staples, and Chicago market energy. Descriptions here
-            are brand storytelling for a demo — not real supplier claims.
+            are brand storytelling for a demo, not real supplier claims.
           </p>
         </div>
         <img
@@ -83,7 +83,7 @@ export default function AboutPage() {
         <div>
           <h2 id="mascot-title">Meet the screamer</h2>
           <p>
-            Our mascot is a screaming lime sticker with zero indoor voice — equal parts vintage skate
+            Our mascot is a screaming lime sticker with zero indoor voice: equal parts vintage skate
             graphic, punk flyer, and die-cut slap. You&apos;ll see it where it helps the brand land, not
             on every section of every page.
           </p>

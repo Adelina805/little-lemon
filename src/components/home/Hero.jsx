@@ -38,7 +38,6 @@ export default function Hero() {
               Explore the Menu
             </Button>
           </div>
-          <p className={styles.annotation}>Fig. 01 — good taste, bad volume</p>
         </div>
 
         <div className={styles.mascotWrap}>
