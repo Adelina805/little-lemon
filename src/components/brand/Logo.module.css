@@ -1,0 +1,40 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
+}
+
+.mark {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-display);
+  line-height: 0.85;
+  letter-spacing: 0.06em;
+  font-size: 1.15rem;
+}
+
+.wordmark span:first-child {
+  color: var(--accent);
+}
+
+.compact .wordmark {
+  font-size: 1rem;
+}
+
+.compact .mark {
+  width: 34px;
+  height: 34px;
+}
+
+@media (max-width: 420px) {
+  .wordmark {
+    font-size: 1rem;
+  }
+}

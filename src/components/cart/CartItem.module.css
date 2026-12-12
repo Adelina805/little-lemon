@@ -1,0 +1,43 @@
+.item {
+  display: grid;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.name {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.price {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-size: var(--text-sm);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.controls input {
+  width: 72px;
+  min-height: 40px;
+  background: var(--bg);
+  border: 1px solid var(--color-border);
+  color: var(--text);
+  padding: 0.35rem 0.5rem;
+}
+
+.controls button {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: underline;
+}

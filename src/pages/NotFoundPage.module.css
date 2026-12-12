@@ -1,0 +1,22 @@
+.page {
+  min-height: 70vh;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  text-align: center;
+  gap: var(--space-3);
+  padding-block: var(--space-9);
+}
+
+.mascot {
+  width: min(220px, 60vw);
+  margin-bottom: var(--space-3);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-4);
+}

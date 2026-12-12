@@ -1,0 +1,129 @@
+.page {
+  padding-bottom: var(--space-9);
+}
+
+.hero {
+  position: relative;
+  min-height: 56vh;
+  display: grid;
+  align-items: end;
+  margin-bottom: var(--space-6);
+}
+
+.heroImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, rgba(9, 11, 9, 0.92) 70%);
+}
+
+.heroCopy {
+  position: relative;
+  z-index: 1;
+  padding-bottom: var(--space-7);
+}
+
+.heroCopy h1 {
+  max-width: 12ch;
+  margin-bottom: var(--space-3);
+}
+
+.content {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filters button {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--color-border);
+  color: var(--text-muted);
+  min-height: 44px;
+}
+
+.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.poster {
+  border: 2px solid var(--accent-local, var(--accent));
+  padding: var(--space-5);
+  display: grid;
+  gap: var(--space-3);
+  background: var(--color-charcoal);
+  min-height: 320px;
+}
+
+.genre {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-local, var(--accent));
+}
+
+.poster h2 {
+  font-size: var(--text-2xl);
+}
+
+.meta {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.recurring {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.reserve {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: auto;
+}
+
+.late,
+.private {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-6);
+  display: grid;
+  gap: var(--space-3);
+  max-width: 48ch;
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
