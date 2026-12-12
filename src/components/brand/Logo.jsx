@@ -5,7 +5,7 @@ import styles from './Logo.module.css'
 export default function Logo({ compact = false, to = '/' }) {
   return (
     <Link to={to} className={`${styles.logo} ${compact ? styles.compact : ''}`} aria-label="Loud Lime home">
-      <img src={headMascot} alt="" aria-hidden="true" className={styles.mark} width="40" height="40" />
+      <img src={headMascot} alt="" aria-hidden="true" className={styles.mark} width="42" height="42" />
       <span className={styles.wordmark} aria-hidden="true">
         <span>LOUD</span>
         <span>LIME</span>

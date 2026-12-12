@@ -24,9 +24,12 @@
 }
 
 .mascot {
-  width: min(220px, 70%);
+  width: min(240px, 75%);
+  height: auto;
   margin-inline: auto;
+  display: block;
   opacity: 0.95;
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.35));
 }
 
 @media (max-width: 900px) {

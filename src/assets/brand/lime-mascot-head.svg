@@ -1,22 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="limeHeadTitle">
-  <title id="limeHeadTitle">Loud Lime mascot head</title>
-  <defs>
-    <radialGradient id="limeHeadGrad" cx="45%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#D8FF4A"/>
-      <stop offset="100%" stop-color="#8BC400"/>
-    </radialGradient>
-  </defs>
-  <ellipse cx="100" cy="108" rx="78" ry="82" fill="url(#limeHeadGrad)" stroke="#090B09" stroke-width="7"/>
-  <path d="M98 28 C106 14 128 16 132 34 C116 32 106 40 98 28Z" fill="#39FF14" stroke="#090B09" stroke-width="4"/>
-  <ellipse cx="72" cy="90" rx="20" ry="24" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
-  <ellipse cx="128" cy="90" rx="20" ry="24" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
-  <circle cx="76" cy="93" r="9" fill="#090B09"/>
-  <circle cx="132" cy="93" r="9" fill="#090B09"/>
-  <circle cx="79" cy="89" r="2.5" fill="#F1F2E8"/>
-  <circle cx="135" cy="89" r="2.5" fill="#F1F2E8"/>
-  <path d="M54 70 Q72 56 90 70" fill="none" stroke="#090B09" stroke-width="5" stroke-linecap="round"/>
-  <path d="M110 70 Q128 56 146 70" fill="none" stroke="#090B09" stroke-width="5" stroke-linecap="round"/>
-  <ellipse cx="100" cy="138" rx="34" ry="36" fill="#090B09"/>
-  <ellipse cx="100" cy="144" rx="20" ry="15" fill="#FF3988"/>
-  <path d="M78 122 Q100 114 122 122" fill="none" stroke="#F1F2E8" stroke-width="3.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="limeHeadTitle">
+  <title id="limeHeadTitle">Loud Lime mascot mark</title>
+
+  <!-- Minimal splatters for identity at mid size -->
+  <g fill="#C6FF00" stroke="#090B09" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="22" cy="88" r="6"/>
+    <circle cx="178" cy="96" r="7"/>
+    <circle cx="34" cy="168" r="4.5"/>
+    <circle cx="170" cy="172" r="5"/>
+  </g>
+
+  <g transform="rotate(5 100 110)">
+    <!-- Shadow mass -->
+    <path
+      d="M104 28
+         C138 30 168 54 176 90
+         C182 122 176 158 156 182
+         C134 206 102 212 74 204
+         C48 196 30 170 26 140
+         C22 108 34 70 58 46
+         C74 32 90 28 104 28Z"
+      fill="#5A8A00"
+      stroke="#090B09"
+      stroke-width="6"
+      stroke-linejoin="round"
+    />
+
+    <!-- Acid body -->
+    <path
+      d="M100 34
+         C130 36 156 56 164 88
+         C170 116 164 148 146 170
+         C126 192 98 198 74 190
+         C52 182 38 158 36 132
+         C34 104 46 72 68 52
+         C80 40 90 34 100 34Z"
+      fill="#C6FF00"
+      stroke="#090B09"
+      stroke-width="5.5"
+      stroke-linejoin="round"
+    />
+
+    <!-- Highlight -->
+    <path
+      d="M70 56
+         C86 44 110 44 124 56
+         C108 54 90 64 80 82
+         C70 100 66 122 68 140
+         C60 116 58 84 70 56Z"
+      fill="#D8FF4A"
+    />
+
+    <!-- Sparse hatch -->
+    <g stroke="#090B09" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
+      <path d="M148 78 L160 92"/>
+      <path d="M150 100 L162 114"/>
+      <path d="M146 122 L158 138"/>
+      <path d="M138 144 L148 160"/>
+    </g>
+
+    <!-- Sparse pores -->
+    <g fill="#090B09" opacity="0.5">
+      <circle cx="78" cy="70" r="1.2"/>
+      <circle cx="96" cy="62" r="1"/>
+      <circle cx="118" cy="68" r="1.1"/>
+      <circle cx="70" cy="96" r="1"/>
+      <circle cx="140" cy="96" r="1.1"/>
+      <circle cx="64" cy="128" r="1"/>
+      <circle cx="136" cy="136" r="1.1"/>
+    </g>
+
+    <!-- Leaf -->
+    <path
+      d="M92 34
+         C96 18 118 16 126 32
+         C114 28 104 38 92 34Z"
+      fill="#39FF14"
+      stroke="#090B09"
+      stroke-width="3.5"
+      stroke-linejoin="round"
+    />
+    <path d="M98 36 L96 26" fill="none" stroke="#090B09" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Brows -->
+    <path d="M54 78 C68 62 88 66 96 80" fill="none" stroke="#090B09" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M108 80 C118 64 140 60 156 76" fill="none" stroke="#090B09" stroke-width="6.5" stroke-linecap="round"/>
+
+    <!-- Squinting eyes -->
+    <ellipse cx="78" cy="94" rx="15" ry="7" fill="#F1F2E8" stroke="#090B09" stroke-width="3.5"/>
+    <ellipse cx="130" cy="92" rx="16" ry="7.5" fill="#F1F2E8" stroke="#090B09" stroke-width="3.5"/>
+    <ellipse cx="80" cy="95" rx="4.5" ry="3.2" fill="#090B09"/>
+    <ellipse cx="132" cy="93" rx="5" ry="3.4" fill="#090B09"/>
+    <path d="M64 90 C74 86 86 86 94 90" fill="none" stroke="#090B09" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M116 88 C126 84 140 84 148 88" fill="none" stroke="#090B09" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M66 102 C74 106 86 106 94 102" fill="none" stroke="#090B09" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M118 100 C126 104 140 104 148 100" fill="none" stroke="#090B09" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Mouth -->
+    <path
+      d="M58 118
+         C74 106 104 104 126 110
+         C148 116 160 130 158 152
+         C156 176 138 192 108 194
+         C78 196 56 180 50 156
+         C46 138 48 126 58 118Z"
+      fill="#090B09"
+    />
+
+    <!-- Tongue -->
+    <path
+      d="M82 158
+         C96 150 118 152 128 162
+         C134 168 128 182 112 186
+         C96 190 78 180 76 168
+         C74 162 78 160 82 158Z"
+      fill="#FF3988"
+      stroke="#090B09"
+      stroke-width="2.8"
+      stroke-linejoin="round"
+    />
+
+    <!-- Upper teeth -->
+    <g fill="#F1F2E8" stroke="#090B09" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M68 122 L78 120 L80 136 L66 134Z"/>
+      <path d="M82 118 L94 116 L96 136 L80 136Z"/>
+      <path d="M98 116 L112 116 L112 136 L96 136Z"/>
+      <path d="M116 118 L130 120 L128 136 L112 136Z"/>
+      <path d="M134 122 L146 126 L142 138 L128 136Z"/>
+    </g>
+
+    <!-- Lower teeth -->
+    <g fill="#F1F2E8" stroke="#090B09" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M72 178 L84 184 L82 192 L70 186Z"/>
+      <path d="M88 184 L102 188 L100 196 L86 192Z"/>
+      <path d="M106 186 L122 186 L120 196 L104 196Z"/>
+      <path d="M126 184 L140 178 L142 188 L128 192Z"/>
+    </g>
+
+    <!-- Cheek marks -->
+    <g stroke="#090B09" stroke-width="2.2" stroke-linecap="round">
+      <path d="M40 128 L52 134"/>
+      <path d="M38 142 L50 146"/>
+      <path d="M154 124 L166 118"/>
+      <path d="M156 138 L170 134"/>
+    </g>
+  </g>
 </svg>

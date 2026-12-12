@@ -30,7 +30,7 @@ Creator names on Unsplash may change; visit the linked photo pages for current a
 
 ## Brand artwork
 
-Original SVG logos and the screaming lime mascot were created for this project:
+Original SVG logos and the skate-sticker screaming lime mascot were created for this project:
 
 - `src/assets/brand/lime-mascot-full.svg`
 - `src/assets/brand/lime-mascot-head.svg`

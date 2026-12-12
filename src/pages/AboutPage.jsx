@@ -84,9 +84,9 @@ export default function AboutPage() {
         <div>
           <h2 id="mascot-title">Meet the screamer</h2>
           <p>
-            Our mascot is a rubber-hose lime with zero indoor voice — equal parts skate graphic, rave
-            flyer, and restaurant sticker. You&apos;ll see it where it helps the brand land, not on every
-            section of every page.
+            Our mascot is a screaming lime sticker with zero indoor voice — equal parts vintage skate
+            graphic, punk flyer, and die-cut slap. You&apos;ll see it where it helps the brand land, not
+            on every section of every page.
           </p>
         </div>
       </section>

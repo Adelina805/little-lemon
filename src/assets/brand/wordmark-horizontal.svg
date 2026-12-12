@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 72" role="img" aria-labelledby="wmHTitle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 80" role="img" aria-labelledby="wmHTitle">
   <title id="wmHTitle">LOUD LIME wordmark</title>
-  <text x="0" y="54" font-family="Anton, Arial Narrow, sans-serif" font-size="56" letter-spacing="4" fill="#C6FF00">LOUD LIME</text>
+  <!-- Bold display lockup with slight punk irregularity via stroke outline -->
+  <g font-family="Anton, Impact, Arial Black, sans-serif" font-size="58" letter-spacing="6">
+    <text x="4" y="58" fill="#090B09">LOUD LIME</text>
+    <text x="0" y="54" fill="#C6FF00" stroke="#090B09" stroke-width="1.5" paint-order="stroke fill">LOUD LIME</text>
+  </g>
+  <!-- Underline slash accent -->
+  <path d="M8 68 L448 72" fill="none" stroke="#FF3988" stroke-width="4" stroke-linecap="square"/>
 </svg>

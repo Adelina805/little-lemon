@@ -1,11 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#090B09"/>
-  <ellipse cx="32" cy="34" rx="22" ry="24" fill="#C6FF00" stroke="#090B09" stroke-width="2"/>
-  <path d="M31 10 C34 4 42 5 43 12 C38 11 34 14 31 10Z" fill="#39FF14" stroke="#090B09" stroke-width="1.5"/>
-  <ellipse cx="24" cy="28" rx="5" ry="6" fill="#F1F2E8" stroke="#090B09" stroke-width="1.5"/>
-  <ellipse cx="40" cy="28" rx="5" ry="6" fill="#F1F2E8" stroke="#090B09" stroke-width="1.5"/>
-  <circle cx="25" cy="29" r="2.2" fill="#090B09"/>
-  <circle cx="41" cy="29" r="2.2" fill="#090B09"/>
-  <ellipse cx="32" cy="42" rx="9" ry="10" fill="#090B09"/>
-  <ellipse cx="32" cy="44" rx="5" ry="4" fill="#FF3988"/>
+  <rect width="64" height="64" rx="10" fill="#090B09"/>
+  <!-- Ultra-reduced scream lime -->
+  <g transform="translate(2 1) rotate(4 30 32)">
+    <ellipse cx="30" cy="34" rx="20" ry="22" fill="#5A8A00"/>
+    <ellipse cx="29" cy="33" rx="18" ry="20" fill="#C6FF00" stroke="#090B09" stroke-width="2"/>
+    <!-- Leaf -->
+    <path d="M26 14 C28 8 36 8 38 14 C34 12 30 16 26 14Z" fill="#39FF14" stroke="#090B09" stroke-width="1.2"/>
+    <!-- Brows -->
+    <path d="M16 26 C22 21 28 22 30 27" fill="none" stroke="#090B09" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M32 27 C36 21 44 21 48 26" fill="none" stroke="#090B09" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Squinting eyes -->
+    <ellipse cx="24" cy="30.5" rx="4.2" ry="2.2" fill="#F1F2E8"/>
+    <ellipse cx="40" cy="30.5" rx="4.4" ry="2.3" fill="#F1F2E8"/>
+    <ellipse cx="24.5" cy="30.8" rx="1.5" ry="1.1" fill="#090B09"/>
+    <ellipse cx="40.5" cy="30.8" rx="1.6" ry="1.15" fill="#090B09"/>
+    <path d="M20 28.5 C22.5 27.2 26 27.2 28.5 28.5" fill="none" stroke="#090B09" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M36 28.5 C38.5 27.2 42 27.2 44.5 28.5" fill="none" stroke="#090B09" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Mouth -->
+    <ellipse cx="32" cy="42" rx="11" ry="10" fill="#090B09"/>
+    <!-- Tongue -->
+    <ellipse cx="32" cy="46" rx="5" ry="3.5" fill="#FF3988"/>
+    <!-- Teeth hints -->
+    <rect x="24" y="35" width="3.2" height="4" rx="0.4" fill="#F1F2E8"/>
+    <rect x="28.5" y="34.5" width="3.4" height="4.2" rx="0.4" fill="#F1F2E8"/>
+    <rect x="33.2" y="34.5" width="3.4" height="4.2" rx="0.4" fill="#F1F2E8"/>
+    <rect x="37.8" y="35" width="3.2" height="4" rx="0.4" fill="#F1F2E8"/>
+  </g>
 </svg>

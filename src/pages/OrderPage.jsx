@@ -93,9 +93,6 @@ export default function OrderPage() {
           Browse the menu, build a cart, and run a simulated pickup checkout. This is a front-end
           demonstration — not a real ordering system.
         </p>
-        <p className="demo-banner">
-          Do not enter real payment card details. None are collected.
-        </p>
         <div className={styles.cartSummary}>
           <p>
             Cart · {items.length} line{items.length === 1 ? '' : 's'} · {formatUSD(subtotalCents)}

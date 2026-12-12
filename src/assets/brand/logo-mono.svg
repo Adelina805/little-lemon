@@ -1,10 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="logoMonoTitle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="logoMonoTitle">
   <title id="logoMonoTitle">Loud Lime monochrome logo</title>
-  <ellipse cx="100" cy="108" rx="78" ry="82" fill="none" stroke="currentColor" stroke-width="8"/>
-  <path d="M98 28 C106 14 128 16 132 34 C116 32 106 40 98 28Z" fill="currentColor"/>
-  <ellipse cx="72" cy="90" rx="16" ry="20" fill="none" stroke="currentColor" stroke-width="5"/>
-  <ellipse cx="128" cy="90" rx="16" ry="20" fill="none" stroke="currentColor" stroke-width="5"/>
-  <circle cx="74" cy="92" r="6" fill="currentColor"/>
-  <circle cx="130" cy="92" r="6" fill="currentColor"/>
-  <ellipse cx="100" cy="138" rx="30" ry="32" fill="currentColor"/>
+  <defs>
+    <mask id="monoMouthMask">
+      <rect width="200" height="210" fill="white"/>
+      <g transform="rotate(5 100 110)" fill="black">
+        <path d="M68 122 L78 120 L80 136 L66 134Z"/>
+        <path d="M82 118 L94 116 L96 136 L80 136Z"/>
+        <path d="M98 116 L112 116 L112 136 L96 136Z"/>
+        <path d="M116 118 L130 120 L128 136 L112 136Z"/>
+        <path d="M134 122 L146 126 L142 138 L128 136Z"/>
+        <path d="M72 178 L84 184 L82 192 L70 186Z"/>
+        <path d="M88 184 L102 188 L100 196 L86 192Z"/>
+        <path d="M106 186 L122 186 L120 196 L104 196Z"/>
+        <path d="M126 184 L140 178 L142 188 L128 192Z"/>
+        <ellipse cx="104" cy="170" rx="16" ry="10"/>
+      </g>
+    </mask>
+  </defs>
+
+  <g transform="rotate(5 100 110)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+    <path
+      d="M100 34
+         C130 36 156 56 164 88
+         C170 116 164 148 146 170
+         C126 192 98 198 74 190
+         C52 182 38 158 36 132
+         C34 104 46 72 68 52
+         C80 40 90 34 100 34Z"
+      stroke-width="7"
+    />
+    <path
+      d="M92 34
+         C96 18 118 16 126 32
+         C114 28 104 38 92 34Z"
+      fill="currentColor"
+      stroke-width="3"
+    />
+    <path d="M98 36 L96 26" stroke-width="3.5"/>
+    <path d="M54 78 C68 62 88 66 96 80" stroke-width="6"/>
+    <path d="M108 80 C118 64 140 60 156 76" stroke-width="6"/>
+    <ellipse cx="78" cy="94" rx="15" ry="7" stroke-width="4"/>
+    <ellipse cx="130" cy="92" rx="16" ry="7.5" stroke-width="4"/>
+    <ellipse cx="80" cy="95" rx="4.5" ry="3.2" fill="currentColor" stroke="none"/>
+    <ellipse cx="132" cy="93" rx="5" ry="3.4" fill="currentColor" stroke="none"/>
+    <path d="M64 90 C74 86 86 86 94 90" stroke-width="2.5"/>
+    <path d="M116 88 C126 84 140 84 148 88" stroke-width="2.5"/>
+    <path d="M40 128 L52 134" stroke-width="2.5"/>
+    <path d="M38 142 L50 146" stroke-width="2.5"/>
+    <path d="M154 124 L166 118" stroke-width="2.5"/>
+    <path d="M156 138 L170 134" stroke-width="2.5"/>
+  </g>
+
+  <g transform="rotate(5 100 110)">
+    <path
+      d="M58 118
+         C74 106 104 104 126 110
+         C148 116 160 130 158 152
+         C156 176 138 192 108 194
+         C78 196 56 180 50 156
+         C46 138 48 126 58 118Z"
+      fill="currentColor"
+      mask="url(#monoMouthMask)"
+    />
+  </g>
 </svg>

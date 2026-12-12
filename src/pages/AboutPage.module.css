@@ -86,7 +86,7 @@
 
 .mascotSection {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 220px 1fr;
   gap: var(--space-6);
   align-items: center;
   border: 1px solid var(--color-border);
@@ -96,6 +96,9 @@
 
 .mascot {
   width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35));
 }
 
 @media (max-width: 800px) {

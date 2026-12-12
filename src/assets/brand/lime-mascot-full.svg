@@ -1,47 +1,240 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-labelledby="limeFullTitle limeFullDesc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" role="img" aria-labelledby="limeFullTitle limeFullDesc">
   <title id="limeFullTitle">Loud Lime screaming lime mascot</title>
-  <desc id="limeFullDesc">A cartoon lime with a wide screaming mouth, manic eyes, cartoon gloves, and sneakers</desc>
-  <defs>
-    <radialGradient id="limeBody" cx="45%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#D8FF4A"/>
-      <stop offset="70%" stop-color="#C6FF00"/>
-      <stop offset="100%" stop-color="#8BC400"/>
-    </radialGradient>
-  </defs>
-  <!-- Arms -->
-  <path d="M48 148 C18 160 12 190 28 205" fill="none" stroke="#090B09" stroke-width="10" stroke-linecap="round"/>
-  <path d="M192 148 C222 160 228 190 212 205" fill="none" stroke="#090B09" stroke-width="10" stroke-linecap="round"/>
-  <!-- Gloves -->
-  <ellipse cx="28" cy="214" rx="18" ry="14" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
-  <ellipse cx="212" cy="214" rx="18" ry="14" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
-  <!-- Legs -->
-  <path d="M95 210 L88 248" fill="none" stroke="#090B09" stroke-width="10" stroke-linecap="round"/>
-  <path d="M145 210 L152 248" fill="none" stroke="#090B09" stroke-width="10" stroke-linecap="round"/>
-  <!-- Sneakers -->
-  <ellipse cx="82" cy="258" rx="24" ry="12" fill="#FF3988" stroke="#090B09" stroke-width="5"/>
-  <ellipse cx="158" cy="258" rx="24" ry="12" fill="#FF3988" stroke="#090B09" stroke-width="5"/>
-  <path d="M68 254 H96" stroke="#F1F2E8" stroke-width="3"/>
-  <path d="M144 254 H172" stroke="#F1F2E8" stroke-width="3"/>
-  <!-- Body -->
-  <ellipse cx="120" cy="120" rx="88" ry="100" fill="url(#limeBody)" stroke="#090B09" stroke-width="7"/>
-  <!-- Leaf -->
-  <path d="M118 22 C126 8 148 10 152 28 C136 26 126 34 118 22Z" fill="#39FF14" stroke="#090B09" stroke-width="4"/>
-  <path d="M120 24 C130 18 140 22 146 28" fill="none" stroke="#090B09" stroke-width="2"/>
-  <!-- Eyes -->
-  <ellipse cx="88" cy="95" rx="22" ry="26" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
-  <ellipse cx="152" cy="95" rx="22" ry="26" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
-  <circle cx="92" cy="98" r="10" fill="#090B09"/>
-  <circle cx="156" cy="98" r="10" fill="#090B09"/>
-  <circle cx="95" cy="94" r="3" fill="#F1F2E8"/>
-  <circle cx="159" cy="94" r="3" fill="#F1F2E8"/>
-  <!-- Brows -->
-  <path d="M68 72 Q88 58 108 72" fill="none" stroke="#090B09" stroke-width="5" stroke-linecap="round"/>
-  <path d="M132 72 Q152 58 172 72" fill="none" stroke="#090B09" stroke-width="5" stroke-linecap="round"/>
-  <!-- Screaming mouth -->
-  <ellipse cx="120" cy="155" rx="38" ry="42" fill="#090B09"/>
-  <ellipse cx="120" cy="162" rx="24" ry="18" fill="#FF3988"/>
-  <path d="M96 138 Q120 128 144 138" fill="none" stroke="#F1F2E8" stroke-width="4" stroke-linecap="round"/>
-  <!-- Cheek marks -->
-  <path d="M58 128 L68 134" stroke="#090B09" stroke-width="3" stroke-linecap="round"/>
-  <path d="M182 128 L172 134" stroke="#090B09" stroke-width="3" stroke-linecap="round"/>
+  <desc id="limeFullDesc">A tilted screaming lime with furrowed brows, squinting eyes, huge mouth, bone-white teeth, hot-pink tongue, and juice splatters in skate-sticker style</desc>
+
+  <!-- Juice splatters -->
+  <g fill="#C6FF00" stroke="#090B09" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="28" cy="118" rx="11" ry="9" transform="rotate(-28 28 118)"/>
+    <ellipse cx="48" cy="78" rx="7" ry="5.5" transform="rotate(-12 48 78)"/>
+    <circle cx="62" cy="52" r="4.5"/>
+    <ellipse cx="252" cy="132" rx="12" ry="9" transform="rotate(22 252 132)"/>
+    <ellipse cx="236" cy="88" rx="8" ry="6" transform="rotate(18 236 88)"/>
+    <circle cx="218" cy="58" r="5"/>
+    <ellipse cx="42" cy="248" rx="9" ry="7" transform="rotate(-35 42 248)"/>
+    <circle cx="68" cy="268" r="4"/>
+    <ellipse cx="232" cy="252" rx="10" ry="7.5" transform="rotate(30 232 252)"/>
+    <circle cx="208" cy="272" r="3.5"/>
+    <path d="M18 168 C8 176 10 192 22 196 C16 184 20 174 18 168Z"/>
+    <path d="M262 178 C274 184 276 200 264 206 C270 192 266 182 262 178Z"/>
+  </g>
+
+  <!-- Body group: slight tilt -->
+  <g transform="rotate(6 140 155)">
+    <!-- Dark shadow mass (right / bottom) -->
+    <path
+      d="M148 38
+         C188 42 228 72 238 118
+         C246 158 238 208 214 244
+         C188 278 148 288 108 278
+         C72 268 48 238 42 198
+         C36 158 48 108 78 72
+         C102 46 124 36 148 38Z"
+      fill="#5A8A00"
+      stroke="#090B09"
+      stroke-width="7"
+      stroke-linejoin="round"
+    />
+
+    <!-- Mid acid body (offset left for highlight plane) -->
+    <path
+      d="M142 46
+         C176 48 210 74 220 112
+         C228 148 222 192 200 226
+         C176 258 142 268 108 258
+         C78 248 58 220 54 186
+         C50 150 60 108 86 78
+         C106 56 124 46 142 46Z"
+      fill="#C6FF00"
+      stroke="#090B09"
+      stroke-width="6.5"
+      stroke-linejoin="round"
+    />
+
+    <!-- Acid highlight lobe (left) -->
+    <path
+      d="M96 72
+         C118 58 148 56 168 70
+         C152 68 128 78 112 98
+         C96 122 88 150 90 176
+         C78 148 76 112 96 72Z"
+      fill="#D8FF4A"
+      opacity="0.92"
+    />
+
+    <!-- Forest hatch shade (right edge) -->
+    <g stroke="#090B09" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+      <path d="M198 96 L214 112"/>
+      <path d="M202 112 L220 128"/>
+      <path d="M204 128 L222 146"/>
+      <path d="M200 146 L218 164"/>
+      <path d="M194 164 L212 184"/>
+      <path d="M186 184 L204 204"/>
+      <path d="M176 204 L192 224"/>
+      <path d="M164 222 L178 242"/>
+      <path d="M208 104 L218 118"/>
+      <path d="M210 136 L220 150"/>
+      <path d="M206 168 L216 182"/>
+      <path d="M190 200 L200 214"/>
+    </g>
+
+    <!-- Peel pores / stipple -->
+    <g fill="#090B09" opacity="0.55">
+      <circle cx="100" cy="88" r="1.3"/>
+      <circle cx="118" cy="78" r="1.1"/>
+      <circle cx="136" cy="84" r="1.4"/>
+      <circle cx="154" cy="76" r="1.1"/>
+      <circle cx="170" cy="90" r="1.2"/>
+      <circle cx="92" cy="108" r="1.2"/>
+      <circle cx="110" cy="102" r="1"/>
+      <circle cx="128" cy="96" r="1.3"/>
+      <circle cx="148" cy="100" r="1.1"/>
+      <circle cx="86" cy="128" r="1.1"/>
+      <circle cx="102" cy="122" r="1"/>
+      <circle cx="188" cy="108" r="1.2"/>
+      <circle cx="196" cy="128" r="1.1"/>
+      <circle cx="190" cy="150" r="1.3"/>
+      <circle cx="80" cy="156" r="1.2"/>
+      <circle cx="74" cy="178" r="1.1"/>
+      <circle cx="182" cy="176" r="1.2"/>
+      <circle cx="170" cy="198" r="1.1"/>
+      <circle cx="94" cy="198" r="1"/>
+      <circle cx="112" cy="210" r="1.2"/>
+      <circle cx="148" cy="214" r="1.1"/>
+      <circle cx="126" cy="72" r="1"/>
+      <circle cx="160" cy="118" r="1.1"/>
+      <circle cx="176" cy="140" r="1"/>
+      <circle cx="88" cy="210" r="1.1"/>
+      <circle cx="158" cy="230" r="1.2"/>
+      <circle cx="132" cy="236" r="1"/>
+    </g>
+
+    <!-- Leaf -->
+    <path
+      d="M128 44
+         C134 22 164 18 176 40
+         C158 36 144 48 128 44Z"
+      fill="#39FF14"
+      stroke="#090B09"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+    <path d="M136 40 C148 32 160 36 168 42" fill="none" stroke="#090B09" stroke-width="2" stroke-linecap="round"/>
+    <!-- Stem -->
+    <path d="M136 48 L132 36" fill="none" stroke="#090B09" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Brows (feral V) -->
+    <path
+      d="M72 98
+         C92 78 118 84 128 102"
+      fill="none"
+      stroke="#090B09"
+      stroke-width="8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M148 102
+         C160 82 188 76 212 98"
+      fill="none"
+      stroke="#090B09"
+      stroke-width="8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <!-- Extra brow weight -->
+    <path d="M78 104 C96 90 116 94 126 106" fill="none" stroke="#090B09" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+    <path d="M152 106 C166 90 188 88 206 102" fill="none" stroke="#090B09" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- Tightly squinting eyes -->
+    <ellipse cx="104" cy="120" rx="20" ry="9" fill="#F1F2E8" stroke="#090B09" stroke-width="4.5"/>
+    <ellipse cx="176" cy="118" rx="21" ry="9.5" fill="#F1F2E8" stroke="#090B09" stroke-width="4.5"/>
+    <ellipse cx="108" cy="121" rx="5.5" ry="4" fill="#090B09"/>
+    <ellipse cx="180" cy="119" rx="6" ry="4.2" fill="#090B09"/>
+    <!-- Upper lid weight -->
+    <path d="M84 114 C98 108 114 108 124 114" fill="none" stroke="#090B09" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M156 112 C170 106 188 106 198 112" fill="none" stroke="#090B09" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Eye bags / strain hatch -->
+    <path d="M86 130 C98 136 114 136 124 130" fill="none" stroke="#090B09" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M158 128 C170 134 188 134 198 128" fill="none" stroke="#090B09" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M90 134 C100 138 114 138 122 134" fill="none" stroke="#090B09" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+    <path d="M162 132 C172 136 186 136 194 132" fill="none" stroke="#090B09" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Nose bridge crease -->
+    <path d="M132 124 L138 138 L146 124" fill="none" stroke="#090B09" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Huge scream mouth cavity -->
+    <path
+      d="M78 156
+         C98 142 140 138 168 144
+         C198 150 216 168 214 196
+         C212 228 188 252 148 256
+         C108 260 78 242 70 210
+         C64 186 66 168 78 156Z"
+      fill="#090B09"
+      stroke="#090B09"
+      stroke-width="3"
+    />
+
+    <!-- Inner mouth depth stipple -->
+    <g fill="#2A0A14" opacity="0.9">
+      <circle cx="140" cy="210" r="2"/>
+      <circle cx="128" cy="222" r="1.6"/>
+      <circle cx="154" cy="220" r="1.8"/>
+      <circle cx="118" cy="208" r="1.4"/>
+      <circle cx="162" cy="206" r="1.5"/>
+      <circle cx="136" cy="232" r="1.5"/>
+    </g>
+
+    <!-- Hot-pink tongue -->
+    <path
+      d="M112 214
+         C128 204 156 204 168 216
+         C176 224 170 240 152 246
+         C132 252 108 242 106 228
+         C104 220 106 216 112 214Z"
+      fill="#FF3988"
+      stroke="#090B09"
+      stroke-width="3.5"
+      stroke-linejoin="round"
+    />
+    <path d="M128 222 C138 218 150 220 156 228" fill="none" stroke="#090B09" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Upper teeth (irregular) -->
+    <g fill="#F1F2E8" stroke="#090B09" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M92 160 L102 158 L106 178 L90 176Z"/>
+      <path d="M108 156 L122 152 L126 176 L106 176Z"/>
+      <path d="M128 152 L144 150 L146 176 L126 176Z"/>
+      <path d="M148 152 L164 154 L164 176 L146 176Z"/>
+      <path d="M168 156 L184 160 L180 178 L164 176Z"/>
+    </g>
+
+    <!-- Lower teeth (irregular) -->
+    <g fill="#F1F2E8" stroke="#090B09" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M96 236 L108 242 L106 252 L92 246Z"/>
+      <path d="M112 242 L128 248 L126 258 L110 252Z"/>
+      <path d="M132 246 L150 248 L148 258 L130 256Z"/>
+      <path d="M154 244 L172 238 L174 250 L156 254Z"/>
+    </g>
+
+    <!-- Gum line hint -->
+    <path d="M90 176 C118 170 160 170 184 178" fill="none" stroke="#5A8A00" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+
+    <!-- Cheek strain hatch -->
+    <g stroke="#090B09" stroke-width="2.4" stroke-linecap="round">
+      <path d="M58 168 L72 176"/>
+      <path d="M56 182 L70 188"/>
+      <path d="M60 196 L72 200"/>
+      <path d="M208 164 L222 156"/>
+      <path d="M210 178 L226 172"/>
+      <path d="M206 194 L220 190"/>
+    </g>
+
+    <!-- Chin / jaw distortion hatch -->
+    <g stroke="#090B09" stroke-width="1.8" stroke-linecap="round" opacity="0.75">
+      <path d="M100 264 L110 274"/>
+      <path d="M118 268 L124 280"/>
+      <path d="M140 270 L142 282"/>
+      <path d="M160 266 L168 278"/>
+    </g>
+  </g>
 </svg>
