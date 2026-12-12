@@ -82,12 +82,14 @@ export default function CartDrawer() {
               >
                 Checkout demo
               </Button>
-              <button type="button" className={styles.clear} onClick={clearCart}>
-                Clear cart
-              </button>
-              <Link to="/menu" onClick={closeCart} className={styles.link}>
-                Continue browsing
-              </Link>
+              <div className={styles.actions}>
+                <button type="button" className={styles.clear} onClick={clearCart}>
+                  Clear cart
+                </button>
+                <Link to="/menu" onClick={closeCart} className={styles.link}>
+                  Continue browsing
+                </Link>
+              </div>
             </div>
           </>
         )}
