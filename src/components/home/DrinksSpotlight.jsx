@@ -36,6 +36,7 @@ export default function DrinksSpotlight() {
             width={900}
             height={600}
             loading="lazy"
+            className={styles.cocktail}
           />
           <img
             src={siteImages.drinkClose}

@@ -47,6 +47,11 @@
   object-fit: cover;
 }
 
+.cocktail {
+  outline: 2px solid var(--color-hot-pink);
+  outline-offset: 0;
+}
+
 .offset {
   width: 72% !important;
   justify-self: end;
