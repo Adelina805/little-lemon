@@ -10,6 +10,15 @@
   overflow: hidden;
 }
 
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 .track {
   display: flex;
   width: max-content;
@@ -21,7 +30,7 @@
   text-transform: uppercase;
   white-space: nowrap;
   padding-block: 0.55rem;
-  animation: marquee 28s linear infinite;
+  animation: marquee-scroll 28s linear infinite;
 }
 
 .track span {
