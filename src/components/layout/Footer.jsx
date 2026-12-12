@@ -11,7 +11,11 @@ export default function Footer() {
       <div className={`container ${styles.grid}`}>
         <div className={styles.brand}>
           <Logo />
-          <p className={styles.tagline}>{restaurant.tagline}</p>
+          <p className={styles.tagline}>
+            GOOD FOOD.
+            <br />
+            BAD VOLUME.
+          </p>
           <p className={styles.meta}>
             {restaurant.neighborhood}, {restaurant.city}
           </p>
