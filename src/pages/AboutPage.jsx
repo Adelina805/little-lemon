@@ -70,37 +70,31 @@ export default function AboutPage() {
           <h2 id="story-title" className="sr-only">
             Our story
           </h2>
-          <div className={styles.storyCopy}>
-            <p>
-              Loud Lime grew out of Mediterranean family recipes that refused to stay polite: citrus
-              forward, herb bright, meant to be shared. In Chicago&apos;s West Loop, that table
-              turned into a dinner room that treats weeknights like occasions and keeps the energy
-              moving long after the last main course.
-            </p>
-            <p>
-              Mario runs the kitchen with the same stubborn standards he grew up with: nothing leaves
-              the pass unless it makes noise on the tongue. Adrian shapes the floor and the late
-              night, building a room where dinner slides into After Dark without losing the food.
-              Warehouse bones, loud music, and plates built for the long haul.
-            </p>
-            <p>
-              The cooking stays produce forward and citrus sharp: bold char, fresh herbs, and
-              shareable plates sturdy enough for last call. When the lights drop, house sets and
-              guest DJs take over, late bites keep coming, and the good kind of chaos takes the
-              room.
-            </p>
+          <div className={styles.storyGrid}>
+            <div className={styles.storyCopy}>
+              <p>
+                Loud Lime grew out of Mediterranean family recipes that refused to stay polite: citrus
+                forward, herb bright, meant to be shared. In Chicago&apos;s West Loop, that table
+                became a dinner room that treats weeknights like occasions.
+              </p>
+              <p>
+                Mario runs the kitchen with the same stubborn standards he grew up with: nothing leaves
+                the pass unless it makes noise on the tongue. Adrian shapes the floor and the late
+                night, so dinner slides into After Dark without losing the food: warehouse bones, loud
+                music, and plates built for last call.
+              </p>
+            </div>
+            <div className={styles.storyMedia}>
+              <img
+                src={siteImages.kitchen}
+                alt="Mario plating citrus-forward Mediterranean dishes in the Loud Lime kitchen"
+                width={1152}
+                height={864}
+                loading="lazy"
+              />
+            </div>
           </div>
         </section>
-
-        <div className={`container ${styles.band}`}>
-          <img
-            src={siteImages.kitchen}
-            alt="Restaurant kitchen with stainless steel surfaces and cooks at work"
-            width={1200}
-            height={800}
-            loading="lazy"
-          />
-        </div>
 
         <section
           id="visit"
@@ -113,12 +107,11 @@ export default function AboutPage() {
           <div className={styles.visitGrid}>
             <div className={styles.visitLocation}>
               <p className={styles.mono}>
-                {restaurant.neighborhood}
-                <br />
-                {restaurant.city}, {restaurant.state}
+                {restaurant.neighborhood}, {restaurant.city}, {restaurant.state}
               </p>
               <p className={styles.visitNote}>
-                A fictional West Loop / Fulton Market setting for the Loud Lime demo.
+                Mediterranean plates, citrus-forward cooking, and a dining room that tips into
+                After Dark when the night gets louder.
               </p>
               <figure className={styles.photo}>
                 <img
