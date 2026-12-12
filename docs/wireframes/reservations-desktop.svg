@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Low-fi desktop reservations wireframe</title>
+  <rect width="1200" height="800" fill="#f4f4f0"/>
+  <rect width="1200" height="64" fill="#ddd"/>
+  <text x="40" y="40" font-family="monospace" font-size="14">HEADER</text>
+  <text x="40" y="120" font-family="sans-serif" font-size="32" font-weight="700">YOU BRING THE CREW…</text>
+  <rect x="40" y="160" width="700" height="560" fill="#fff" stroke="#222"/>
+  <text x="60" y="200" font-family="monospace" font-size="14">BOOKING FORM</text>
+  <rect x="60" y="220" width="300" height="36" fill="#eee" stroke="#222"/>
+  <rect x="380" y="220" width="300" height="36" fill="#eee" stroke="#222"/>
+  <rect x="60" y="280" width="140" height="40" fill="#eee" stroke="#222"/>
+  <rect x="220" y="280" width="140" height="40" fill="#eee" stroke="#222"/>
+  <rect x="380" y="280" width="140" height="40" fill="#222"/>
+  <rect x="60" y="360" width="620" height="200" fill="#f7f7f7" stroke="#222"/>
+  <text x="80" y="390" font-family="monospace" font-size="12">GUEST DETAILS</text>
+  <rect x="60" y="640" width="620" height="48" fill="#c6ff00" stroke="#222"/>
+  <rect x="780" y="160" width="360" height="420" fill="#fff" stroke="#222"/>
+  <text x="800" y="200" font-family="monospace" font-size="14">TICKET SUMMARY</text>
+</svg>

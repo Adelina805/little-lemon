@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" role="img" aria-labelledby="title">
+  <title id="title">Low-fi mobile reservations wireframe</title>
+  <rect width="390" height="844" fill="#f4f4f0"/>
+  <rect width="390" height="56" fill="#ddd"/>
+  <text x="16" y="100" font-family="sans-serif" font-size="24" font-weight="700">RESERVE</text>
+  <rect x="16" y="130" width="358" height="140" fill="#fff" stroke="#222"/>
+  <text x="28" y="160" font-family="monospace" font-size="12">TICKET SUMMARY</text>
+  <rect x="16" y="290" width="358" height="480" fill="#fff" stroke="#222"/>
+  <text x="28" y="320" font-family="monospace" font-size="12">FORM FIELDS + TIME SLOTS</text>
+  <rect x="16" y="720" width="358" height="48" fill="#c6ff00" stroke="#222"/>
+</svg>
