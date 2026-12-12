@@ -1,0 +1,131 @@
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes neon-flicker {
+  0%,
+  19%,
+  21%,
+  23%,
+  25%,
+  54%,
+  56%,
+  100% {
+    opacity: 1;
+    text-shadow: 0 0 12px rgba(198, 255, 0, 0.45);
+  }
+  20%,
+  24%,
+  55% {
+    opacity: 0.72;
+    text-shadow: none;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ticket-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) rotate(-1.5deg) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0) scale(1);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+.anim-fade-up {
+  animation: fade-up var(--duration-slow) var(--ease-out) both;
+}
+
+.anim-fade-in {
+  animation: fade-in var(--duration) var(--ease-out) both;
+}
+
+.anim-stagger > * {
+  animation: fade-up var(--duration-slow) var(--ease-out) both;
+}
+
+.anim-stagger > *:nth-child(1) {
+  animation-delay: 0ms;
+}
+.anim-stagger > *:nth-child(2) {
+  animation-delay: 80ms;
+}
+.anim-stagger > *:nth-child(3) {
+  animation-delay: 160ms;
+}
+.anim-stagger > *:nth-child(4) {
+  animation-delay: 240ms;
+}
+.anim-stagger > *:nth-child(5) {
+  animation-delay: 320ms;
+}
+
+.mascot-wiggle:hover,
+.mascot-wiggle:focus-visible {
+  animation: wiggle 0.45s var(--ease-snap);
+}
+
+.neon-flicker {
+  animation: neon-flicker 2.8s linear 1;
+}
+
+.ticket-reveal {
+  animation: ticket-reveal 0.7s var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-up,
+  .anim-fade-in,
+  .anim-stagger > *,
+  .mascot-wiggle:hover,
+  .neon-flicker,
+  .ticket-reveal {
+    animation: none !important;
+  }
+}

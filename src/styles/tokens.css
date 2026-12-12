@@ -1,0 +1,71 @@
+:root {
+  /* Color tokens — Loud Lime brand */
+  --color-midnight: #090b09;
+  --color-charcoal: #151915;
+  --color-surface: #202520;
+  --color-acid: #c6ff00;
+  --color-electric: #39ff14;
+  --color-hot-pink: #ff3988;
+  --color-bone: #f1f2e8;
+  --color-muted: #a0a89e;
+  --color-border: #343b34;
+  --color-danger: #ff5c5c;
+  --color-success: #39ff14;
+
+  --bg: var(--color-midnight);
+  --bg-elevated: var(--color-charcoal);
+  --bg-surface: var(--color-surface);
+  --text: var(--color-bone);
+  --text-muted: var(--color-muted);
+  --accent: var(--color-acid);
+  --accent-text: var(--color-midnight);
+  --focus-ring: var(--color-acid);
+
+  /* Typography */
+  --font-display: 'Anton', 'Arial Narrow', Impact, sans-serif;
+  --font-body: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+
+  --text-xs: clamp(0.7rem, 0.65rem + 0.2vw, 0.8rem);
+  --text-sm: clamp(0.85rem, 0.8rem + 0.25vw, 0.95rem);
+  --text-base: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  --text-lg: clamp(1.15rem, 1.05rem + 0.5vw, 1.35rem);
+  --text-xl: clamp(1.4rem, 1.2rem + 1vw, 1.85rem);
+  --text-2xl: clamp(1.85rem, 1.4rem + 2vw, 2.75rem);
+  --text-3xl: clamp(2.4rem, 1.6rem + 3.5vw, 4.25rem);
+  --text-hero: clamp(3rem, 1.6rem + 6vw, 7.25rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --header-height: 4.5rem;
+  --container: min(1120px, calc(100% - 2.5rem));
+  --container-wide: min(1320px, calc(100% - 2rem));
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration: 280ms;
+  --duration-slow: 500ms;
+
+  --shadow-neon: 0 0 24px rgba(198, 255, 0, 0.35);
+  --grain-opacity: 0.045;
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-labelledby="limeConfusedTitle">
+  <title id="limeConfusedTitle">Confused Loud Lime mascot</title>
+  <defs>
+    <radialGradient id="limeConfusedGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#D8FF4A"/>
+      <stop offset="100%" stop-color="#8BC400"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="100" cy="110" rx="78" ry="86" fill="url(#limeConfusedGrad)" stroke="#090B09" stroke-width="7"/>
+  <path d="M98 28 C106 14 128 16 132 34 C116 32 106 40 98 28Z" fill="#39FF14" stroke="#090B09" stroke-width="4" transform="rotate(-18 115 30)"/>
+  <ellipse cx="72" cy="95" rx="18" ry="22" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
+  <ellipse cx="132" cy="90" rx="22" ry="26" fill="#F1F2E8" stroke="#090B09" stroke-width="5"/>
+  <circle cx="68" cy="98" r="7" fill="#090B09"/>
+  <circle cx="138" cy="94" r="10" fill="#090B09"/>
+  <path d="M55 74 Q70 68 85 78" fill="none" stroke="#090B09" stroke-width="5" stroke-linecap="round"/>
+  <path d="M112 64 Q132 52 150 68" fill="none" stroke="#090B09" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="100" cy="145" rx="28" ry="22" fill="#090B09"/>
+  <ellipse cx="100" cy="148" rx="16" ry="10" fill="#FF3988"/>
+  <text x="158" y="58" font-family="Space Mono, monospace" font-size="28" fill="#C6FF00" stroke="#090B09" stroke-width="2">?</text>
+  <text x="42" y="48" font-family="Space Mono, monospace" font-size="18" fill="#FF3988" stroke="#090B09" stroke-width="1.5">?</text>
+</svg>
