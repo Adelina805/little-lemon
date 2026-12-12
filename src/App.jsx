@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
+import DemoOrderConfirm from './components/cart/DemoOrderConfirm'
 import Layout from './components/layout/Layout'
 import { BookingProvider } from './context/BookingContext'
 import { CartProvider } from './context/CartContext'
@@ -33,6 +34,7 @@ export default function App() {
                 <Route path="reservations" element={<BookingPage />} />
                 <Route path="booking" element={<Navigate to="/reservations" replace />} />
                 <Route path="confirmed" element={<ConfirmedBooking />} />
+                <Route path="order-received" element={<DemoOrderConfirm />} />
                 <Route path="after-dark" element={<AfterDarkPage />} />
                 <Route path="about" element={<AboutPage />} />
                 <Route path="visit" element={<Navigate to="/about?section=visit" replace />} />

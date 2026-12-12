@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import Button from '../ui/Button'
 import { useCart } from '../../context/CartContext'
 import { formatUSD } from '../../utils/currency'
@@ -6,6 +7,7 @@ import styles from './DemoCheckoutModal.module.css'
 
 export default function DemoCheckoutModal() {
   const { isCheckoutOpen, closeCheckout, items, subtotalCents, placeDemoOrder } = useCart()
+  const navigate = useNavigate()
   const [submitting, setSubmitting] = useState(false)
   const [pickup, setPickup] = useState({ name: '', phone: '', time: 'asap' })
   const [errors, setErrors] = useState({})
@@ -44,7 +46,7 @@ export default function DemoCheckoutModal() {
     if (submitting || items.length === 0) return
     if (!validatePickup()) return
     setSubmitting(true)
-    placeDemoOrder({
+    const order = placeDemoOrder({
       name: pickup.name.trim(),
       phone: pickup.phone.trim(),
       time: pickup.time,
@@ -52,6 +54,7 @@ export default function DemoCheckoutModal() {
     setPickup({ name: '', phone: '', time: 'asap' })
     setErrors({})
     setSubmitting(false)
+    if (order) navigate('/order-received')
   }
 
   return (

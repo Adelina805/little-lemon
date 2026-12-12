@@ -1,21 +1,33 @@
 import { useEffect } from 'react'
+import { useNavigate } from 'react-router-dom'
 import Button from '../ui/Button'
+import EmptyState from '../ui/EmptyState'
 import { useCart } from '../../context/CartContext'
 import { formatUSD } from '../../utils/currency'
 import styles from './DemoOrderConfirm.module.css'
 
 export default function DemoOrderConfirm() {
   const { lastOrder, clearLastOrder } = useCart()
+  const navigate = useNavigate()
 
   useEffect(() => {
-    if (!lastOrder) return undefined
-    document.title = 'Order received · Loud Lime'
-    return () => {
-      document.title = 'Loud Lime'
-    }
+    document.title = lastOrder
+      ? 'Order received · Loud Lime'
+      : 'No order found · Loud Lime'
   }, [lastOrder])
 
-  if (!lastOrder) return null
+  if (!lastOrder) {
+    return (
+      <div className={`page container ${styles.confirm}`}>
+        <EmptyState
+          title="No demo order on this stub"
+          description="It looks like you opened the order confirmation page without placing a demo order. Add something from the menu and check out to land here."
+          actionLabel="Browse the menu"
+          actionTo="/menu"
+        />
+      </div>
+    )
+  }
 
   return (
     <div className={`page container ${styles.confirm}`}>
@@ -31,7 +43,14 @@ export default function DemoOrderConfirm() {
           </li>
         ))}
       </ul>
-      <Button type="button" variant="primary" onClick={clearLastOrder}>
+      <Button
+        type="button"
+        variant="primary"
+        onClick={() => {
+          clearLastOrder()
+          navigate('/menu')
+        }}
+      >
         Place another demo order
       </Button>
     </div>

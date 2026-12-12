@@ -5,7 +5,6 @@ import Footer from './Footer'
 import Marquee from '../brand/Marquee'
 import CartDrawer from '../cart/CartDrawer'
 import DemoCheckoutModal from '../cart/DemoCheckoutModal'
-import DemoOrderConfirm from '../cart/DemoOrderConfirm'
 import MobileCartBar from './MobileCartBar'
 import { useCart } from '../../context/CartContext'
 import { BOTTOM_BAR_HIDDEN_PATHS } from './navItems'
@@ -34,7 +33,6 @@ function BottomBarSpacer() {
 
 export default function Layout() {
   const location = useLocation()
-  const { lastOrder } = useCart()
 
   useEffect(() => {
     const main = document.getElementById('main-content')
@@ -45,7 +43,7 @@ export default function Layout() {
     if (!section) {
       window.scrollTo(0, 0)
     }
-  }, [location.pathname, location.search, lastOrder])
+  }, [location.pathname, location.search])
 
   useEffect(() => {
     const syncGlowTop = () => {
@@ -73,7 +71,7 @@ export default function Layout() {
       <Marquee />
       <Header />
       <main id="main-content" className={styles.main} tabIndex={-1}>
-        {lastOrder ? <DemoOrderConfirm /> : <Outlet />}
+        <Outlet />
       </main>
       <Footer />
       <BottomBarSpacer />
