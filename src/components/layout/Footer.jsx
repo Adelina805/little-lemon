@@ -55,7 +55,6 @@ export default function Footer() {
           <h2 className={styles.heading}>Contact</h2>
           <p className={styles.meta}>{restaurant.phone}</p>
           <p className={styles.meta}>{restaurant.email}</p>
-          <p className={styles.note}>{restaurant.locationNote}</p>
         </div>
       </div>
 

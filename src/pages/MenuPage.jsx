@@ -41,10 +41,6 @@ export default function MenuPage() {
           A printed-menu energy crossed with a music zine. Filter by diet, search by craving, ignore
           anyone who tells you to keep it down.
         </p>
-        <p className="demo-banner">
-          Menu and allergen information are illustrative for this educational demo. Do not rely on
-          them for real allergy decisions.
-        </p>
       </div>
 
       <div className="container">

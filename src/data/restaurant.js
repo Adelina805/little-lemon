@@ -20,9 +20,6 @@ export const restaurant = {
   state: 'IL',
   timezone: 'America/Chicago',
   timezoneLabel: 'Central Time (Chicago)',
-  // Intentionally non-specific — fictional educational project
-  locationNote:
-    'Fictional destination inspired by Chicago’s West Loop warehouse-restaurant corridor. Not a real address.',
   phone: '(312) 555-0199',
   email: 'hello@loudlime.demo',
   hours: {

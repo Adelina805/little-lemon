@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Accordion from '../components/ui/Accordion'
 import Button from '../components/ui/Button'
+import { siteImages } from '../data/images'
 import { restaurant } from '../data/restaurant'
 import styles from './ContactPage.module.css'
 
@@ -80,22 +81,15 @@ export default function ContactPage() {
             <br />
             {restaurant.city}, {restaurant.state}
           </p>
-          <p className={styles.note}>{restaurant.locationNote}</p>
-          <div className={styles.map} role="img" aria-label="Illustrative stylized map of Chicago West Loop area">
-            <svg viewBox="0 0 400 260" aria-hidden="true">
-              <rect width="400" height="260" fill="#151915" />
-              <g stroke="#343B34" strokeWidth="1">
-                <path d="M0 80 H400 M0 140 H400 M0 200 H400 M80 0 V260 M160 0 V260 M240 0 V260 M320 0 V260" />
-              </g>
-              <rect x="150" y="110" width="90" height="50" fill="#C6FF00" />
-              <text x="160" y="140" fill="#090B09" fontFamily="Space Mono, monospace" fontSize="12">
-                LOUD LIME
-              </text>
-              <text x="24" y="36" fill="#A0A89E" fontFamily="Space Mono, monospace" fontSize="11">
-                ILLUSTRATIVE · NOT A REAL PIN
-              </text>
-            </svg>
-          </div>
+          <figure className={styles.map}>
+            <img
+              src={siteImages.chicagoNight}
+              alt="Chicago city skyline at night — West Loop / Fulton Market area atmosphere"
+              width={1400}
+              height={933}
+              loading="lazy"
+            />
+          </figure>
         </section>
 
         <section aria-labelledby="hours-title">
