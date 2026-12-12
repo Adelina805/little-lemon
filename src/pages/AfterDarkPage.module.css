@@ -1,4 +1,5 @@
 .page {
+  padding-top: 0;
   padding-bottom: var(--space-9);
 }
 
