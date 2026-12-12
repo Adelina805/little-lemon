@@ -5,11 +5,26 @@
   overflow: hidden;
 }
 
+.section.inverted {
+  background: var(--color-charcoal);
+  color: var(--accent);
+  border-block: 1px solid var(--accent);
+}
+
+.section.compact {
+  padding-block: var(--space-7);
+}
+
 .inner {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: var(--space-6);
   align-items: center;
+}
+
+.compact .inner {
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
 }
 
 .copy h2 {
@@ -19,10 +34,31 @@
   max-width: 10ch;
 }
 
+.compact .copy h2 {
+  font-size: clamp(1.85rem, 1.4rem + 2vw, 2.75rem);
+  margin-bottom: var(--space-2);
+  max-width: none;
+}
+
+.inverted .copy h2 {
+  color: var(--accent);
+}
+
 .copy p {
   max-width: 36ch;
   margin-bottom: var(--space-5);
   font-size: var(--text-lg);
+  color: inherit;
+}
+
+.compact .copy p {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-base);
+  max-width: 52ch;
+}
+
+.inverted .copy p {
+  color: var(--text);
 }
 
 .btn {
@@ -33,6 +69,16 @@
 
 .btn:hover {
   box-shadow: 0 0 0 2px var(--color-midnight) !important;
+}
+
+.inverted .btn {
+  background: var(--accent) !important;
+  color: var(--accent-text) !important;
+  border-color: var(--accent) !important;
+}
+
+.inverted .btn:hover {
+  box-shadow: 0 0 0 2px var(--accent) !important;
 }
 
 .mascot {

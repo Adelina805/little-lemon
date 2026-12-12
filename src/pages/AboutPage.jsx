@@ -1,8 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import Accordion from '../components/ui/Accordion'
-import Button from '../components/ui/Button'
-import LimeMascot from '../components/brand/LimeMascot'
+import ReservationCTA from '../components/home/ReservationCTA'
 import { siteImages } from '../data/images'
 import { restaurant } from '../data/restaurant'
 import useSectionScroll from '../hooks/useSectionScroll'
@@ -56,7 +55,8 @@ export default function AboutPage() {
   }, [])
 
   return (
-    <div className={`page ${styles.page}`}>
+    <>
+      <div className={`page ${styles.page}`}>
       <section className={`container ${styles.story}`} aria-labelledby="story-title">
         <div className={styles.storyCopy}>
           <h1 id="story-title" className="neon-flicker">
@@ -167,23 +167,11 @@ export default function AboutPage() {
         <h2 id="faq-title">FAQ</h2>
         <Accordion items={FAQ} />
       </section>
+      </div>
 
-      <section className={`container ${styles.cta}`} aria-labelledby="cta-title">
-        <LimeMascot
-          variant="full"
-          className={styles.mascot}
-          decorative={false}
-          alt="Loud Lime screaming lime mascot"
-        />
-        <div className={styles.ctaCopy}>
-          <h2 id="cta-title" className="neon-flicker">
-            See you tonight.
-          </h2>
-          <Button to="/reservations" variant="primary">
-            Reserve a Table
-          </Button>
-        </div>
-      </section>
-    </div>
+      <ReservationCTA title="See you tonight." titleId="cta-title">
+        The West Loop table is waiting. Book dinner before the room tips into After Dark.
+      </ReservationCTA>
+    </>
   )
 }

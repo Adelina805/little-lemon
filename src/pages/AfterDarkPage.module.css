@@ -114,15 +114,6 @@
   margin-top: auto;
 }
 
-.late,
-.private {
-  border-top: 1px solid var(--color-border);
-  padding-top: var(--space-6);
-  display: grid;
-  gap: var(--space-3);
-  max-width: 48ch;
-}
-
 @media (max-width: 760px) {
   .grid {
     grid-template-columns: 1fr;
