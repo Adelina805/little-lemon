@@ -47,6 +47,23 @@ export default function Layout() {
     }
   }, [location.pathname, location.search, lastOrder])
 
+  useEffect(() => {
+    const syncGlowTop = () => {
+      const header = document.querySelector('[data-site-header]')
+      if (!header) return
+      const bottom = Math.max(0, header.getBoundingClientRect().bottom)
+      document.documentElement.style.setProperty('--glow-top', `${bottom}px`)
+    }
+
+    syncGlowTop()
+    window.addEventListener('scroll', syncGlowTop, { passive: true })
+    window.addEventListener('resize', syncGlowTop)
+    return () => {
+      window.removeEventListener('scroll', syncGlowTop)
+      window.removeEventListener('resize', syncGlowTop)
+    }
+  }, [location.pathname])
+
   return (
     <div className={styles.shell}>
       <a href="#main-content" className="skip-link">

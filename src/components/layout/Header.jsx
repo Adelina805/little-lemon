@@ -48,7 +48,10 @@ export default function Header() {
 
   return (
     <>
-      <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
+      <header
+        data-site-header
+        className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}
+      >
         <div className={styles.inner}>
           <Logo />
           <nav className={styles.nav} aria-label="Primary">

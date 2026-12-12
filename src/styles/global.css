@@ -5,10 +5,21 @@
 @import './empty.css';
 
 body {
+  background: var(--bg);
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  top: var(--glow-top);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9998;
   background:
-    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(198, 255, 0, 0.08), transparent 55%),
-    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(255, 57, 136, 0.06), transparent 50%),
-    var(--bg);
+    radial-gradient(ellipse 90% 60% at 10% -10%, rgba(198, 255, 0, 0.24), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 0%, rgba(255, 57, 136, 0.18), transparent 50%);
 }
 
 body::before {

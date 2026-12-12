@@ -1,9 +1,13 @@
 .strip {
   position: relative;
+  height: var(--marquee-height);
+  display: flex;
+  align-items: center;
   background: var(--accent);
   color: var(--accent-text);
   border-bottom: 1px solid var(--color-midnight);
   overflow: hidden;
+  box-sizing: border-box;
 }
 
 .inner {
@@ -29,7 +33,6 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   white-space: nowrap;
-  padding-block: 0.55rem;
   animation: marquee-scroll 28s linear infinite;
 }
 

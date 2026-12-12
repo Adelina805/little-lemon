@@ -48,6 +48,8 @@
   --space-10: 8rem;
 
   --header-height: 4.5rem;
+  --marquee-height: 2.125rem;
+  --glow-top: calc(var(--marquee-height) + var(--header-height));
   --container: min(1120px, calc(100% - 2.5rem));
   --container-wide: var(--container);
 
