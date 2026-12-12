@@ -8,7 +8,7 @@ import styles from './Footer.module.css'
 export default function Footer() {
   return (
     <footer className={styles.footer}>
-      <div className={`container-wide ${styles.grid}`}>
+      <div className={`container ${styles.grid}`}>
         <div className={styles.brand}>
           <Logo />
           <p className={styles.tagline}>{restaurant.tagline}</p>
@@ -50,7 +50,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className={`container-wide ${styles.bottom}`}>
+      <div className={`container ${styles.bottom}`}>
         <p>{restaurant.demoDisclaimer}</p>
         <p>
           © {new Date().getFullYear()} Loud Lime demo ·{' '}

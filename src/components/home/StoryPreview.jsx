@@ -6,7 +6,7 @@ import styles from './StoryPreview.module.css'
 export default function StoryPreview() {
   return (
     <section className={`section ${styles.section}`} aria-labelledby="story-preview-title">
-      <div className={`container-wide ${styles.grid}`}>
+      <div className={`container ${styles.grid}`}>
         <div className={styles.media}>
           <img
             src={siteImages.interior}

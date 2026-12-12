@@ -49,7 +49,7 @@
 
   --header-height: 4.5rem;
   --container: min(1120px, calc(100% - 2.5rem));
-  --container-wide: min(1320px, calc(100% - 2rem));
+  --container-wide: var(--container);
 
   --radius-sm: 2px;
   --radius-md: 4px;

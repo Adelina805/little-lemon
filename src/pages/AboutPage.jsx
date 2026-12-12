@@ -19,7 +19,7 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className={`container-wide ${styles.band}`}>
+      <div className={`container ${styles.band}`}>
         <img
           src={siteImages.founders}
           alt="Shared plates on a restaurant table under warm lighting"
@@ -56,7 +56,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className={`container-wide ${styles.split}`} aria-labelledby="philosophy-title">
+      <section className={`container ${styles.split}`} aria-labelledby="philosophy-title">
         <div>
           <h2 id="philosophy-title">Culinary philosophy</h2>
           <p>

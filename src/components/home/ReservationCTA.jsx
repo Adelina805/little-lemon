@@ -5,7 +5,7 @@ import styles from './ReservationCTA.module.css'
 export default function ReservationCTA() {
   return (
     <section className={styles.section} aria-labelledby="reserve-cta-title">
-      <div className={`container-wide ${styles.inner}`}>
+      <div className={`container ${styles.inner}`}>
         <div className={styles.copy}>
           <h2 id="reserve-cta-title">Table for trouble?</h2>
           <p>

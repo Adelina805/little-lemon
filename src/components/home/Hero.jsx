@@ -20,7 +20,7 @@ export default function Hero() {
         <div className={styles.overlay} aria-hidden="true" />
       </div>
 
-      <div className={`container-wide ${styles.content}`}>
+      <div className={`container ${styles.content}`}>
         <div className={`${styles.copy} anim-stagger`}>
           <p className={`${styles.brand} neon-flicker`} id="hero-heading">
             LOUD LIME

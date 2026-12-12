@@ -10,7 +10,7 @@ export default function FeaturedMenu() {
 
   return (
     <section id="featured" className={`section ${styles.section}`} aria-labelledby="featured-title">
-      <div className="container-wide">
+      <div className="container">
         <SectionHeading
           title="Turn up the taste."
           description="Signature plates built for sharing: citrus-forward, Mediterranean-rooted, and a little too loud for a quiet night in."

@@ -5,7 +5,7 @@ import styles from './DrinksSpotlight.module.css'
 export default function DrinksSpotlight() {
   return (
     <section className={`section ${styles.section}`} aria-labelledby="drinks-title">
-      <div className={`container-wide ${styles.grid}`}>
+      <div className={`container ${styles.grid}`}>
         <div>
           <SectionHeading
             title="Freshly squeezed. Questionably loud."

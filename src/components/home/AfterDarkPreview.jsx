@@ -8,7 +8,7 @@ export default function AfterDarkPreview() {
 
   return (
     <section className={`section ${styles.section}`} aria-labelledby="after-dark-preview">
-      <div className="container-wide">
+      <div className="container">
         <SectionHeading
           title="When the kitchen gets louder."
           description="Dinner turns into a social lounge: house music, guest DJs, and late-night bites."
