@@ -4,6 +4,32 @@
   flex-direction: column;
 }
 
+/* Atmosphere lives inside #root's stacking context so overlays can sit above it. */
+.shell::after {
+  content: '';
+  position: fixed;
+  top: var(--glow-top);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: var(--z-atmosphere);
+  background:
+    radial-gradient(ellipse 90% 60% at 10% -10%, rgba(198, 255, 0, 0.24), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 0%, rgba(255, 57, 136, 0.18), transparent 50%);
+}
+
+.shell::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: calc(var(--z-atmosphere) + 1);
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
 .main {
   flex: 1;
   outline: none;
