@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import Accordion from '../components/ui/Accordion'
+import PageBanner from '../components/ui/PageBanner'
 import ReservationCTA from '../components/home/ReservationCTA'
 import { siteImages } from '../data/images'
 import { restaurant } from '../data/restaurant'
@@ -57,116 +58,115 @@ export default function AboutPage() {
   return (
     <>
       <div className={`page ${styles.page}`}>
-      <section className={`container ${styles.story}`} aria-labelledby="story-title">
-        <div className={styles.storyCopy}>
-          <h1 id="story-title" className="neon-flicker">
-            We were never good at being quiet.
-          </h1>
-          <p>
-            Loud Lime grew out of Mediterranean family recipes that refused to stay polite: citrus
-            forward, herb bright, meant to be shared. In Chicago&apos;s West Loop, that table
-            turned into a dinner room that treats weeknights like occasions and keeps the energy
-            moving long after the last main course.
-          </p>
-          <p>
-            Mario runs the kitchen with the same stubborn standards he grew up with: nothing leaves
-            the pass unless it makes noise on the tongue. Adrian shapes the floor and the late
-            night, building a room where dinner slides into After Dark without losing the food.
-            Warehouse bones, loud music, and plates built for the long haul.
-          </p>
-          <p>
-            The cooking stays produce forward and citrus sharp: bold char, fresh herbs, and
-            shareable plates sturdy enough for last call. When the lights drop, house sets and
-            guest DJs take over, late bites keep coming, and the good kind of chaos takes the
-            room.
-          </p>
-        </div>
-        <div className={styles.storyMedia}>
+        <PageBanner
+          image={siteImages.founders}
+          alt="Shared plates on a restaurant table under warm lighting"
+          title="We were never good at being quiet."
+          lede="Mediterranean recipes that refused to stay polite — citrus forward, herb bright, built for Chicago nights."
+          objectPosition="center 55%"
+        />
+
+        <section className={`container ${styles.story}`} aria-labelledby="story-title">
+          <h2 id="story-title" className="sr-only">
+            Our story
+          </h2>
+          <div className={styles.storyCopy}>
+            <p>
+              Loud Lime grew out of Mediterranean family recipes that refused to stay polite: citrus
+              forward, herb bright, meant to be shared. In Chicago&apos;s West Loop, that table
+              turned into a dinner room that treats weeknights like occasions and keeps the energy
+              moving long after the last main course.
+            </p>
+            <p>
+              Mario runs the kitchen with the same stubborn standards he grew up with: nothing leaves
+              the pass unless it makes noise on the tongue. Adrian shapes the floor and the late
+              night, building a room where dinner slides into After Dark without losing the food.
+              Warehouse bones, loud music, and plates built for the long haul.
+            </p>
+            <p>
+              The cooking stays produce forward and citrus sharp: bold char, fresh herbs, and
+              shareable plates sturdy enough for last call. When the lights drop, house sets and
+              guest DJs take over, late bites keep coming, and the good kind of chaos takes the
+              room.
+            </p>
+          </div>
+        </section>
+
+        <div className={`container ${styles.band}`}>
           <img
-            src={siteImages.founders}
-            alt="Shared plates on a restaurant table under warm lighting"
+            src={siteImages.kitchen}
+            alt="Restaurant kitchen with stainless steel surfaces and cooks at work"
             width={1200}
             height={800}
-            loading="eager"
+            loading="lazy"
           />
         </div>
-      </section>
 
-      <div className={`container ${styles.band}`}>
-        <img
-          src={siteImages.kitchen}
-          alt="Restaurant kitchen with stainless steel surfaces and cooks at work"
-          width={1200}
-          height={800}
-          loading="lazy"
-        />
-      </div>
-
-      <section
-        id="visit"
-        className={`container ${styles.visit}`}
-        aria-labelledby="visit-title"
-      >
-        <h2 id="visit-title" className="neon-flicker">
-          Find the noise.
-        </h2>
-        <div className={styles.visitGrid}>
-          <div className={styles.visitLocation}>
-            <p className={styles.mono}>
-              {restaurant.neighborhood}
-              <br />
-              {restaurant.city}, {restaurant.state}
-            </p>
-            <p className={styles.visitNote}>
-              A fictional West Loop / Fulton Market setting for the Loud Lime demo.
-            </p>
-            <figure className={styles.photo}>
-              <img
-                src={siteImages.chicagoNight}
-                alt="Chicago city skyline at night, West Loop / Fulton Market area atmosphere"
-                width={1400}
-                height={933}
-                loading="lazy"
-              />
-            </figure>
-          </div>
-
-          <div className={styles.visitDetails}>
-            <div>
-              <h3 className={styles.sub}>Dinner</h3>
-              <ul className={styles.hours}>
-                {restaurant.hours.dinner.map((row) => (
-                  <li key={row.days}>
-                    <span>{row.days}</span>
-                    <span>{row.time}</span>
-                  </li>
-                ))}
-              </ul>
+        <section
+          id="visit"
+          className={`container ${styles.visit}`}
+          aria-labelledby="visit-title"
+        >
+          <h2 id="visit-title" className="neon-flicker">
+            Find the noise.
+          </h2>
+          <div className={styles.visitGrid}>
+            <div className={styles.visitLocation}>
+              <p className={styles.mono}>
+                {restaurant.neighborhood}
+                <br />
+                {restaurant.city}, {restaurant.state}
+              </p>
+              <p className={styles.visitNote}>
+                A fictional West Loop / Fulton Market setting for the Loud Lime demo.
+              </p>
+              <figure className={styles.photo}>
+                <img
+                  src={siteImages.chicagoNight}
+                  alt="Chicago city skyline at night, West Loop / Fulton Market area atmosphere"
+                  width={1400}
+                  height={933}
+                  loading="lazy"
+                />
+              </figure>
             </div>
-            <div>
-              <h3 className={styles.sub}>After Dark</h3>
-              <ul className={styles.hours}>
-                {restaurant.hours.afterDark.map((row) => (
-                  <li key={row.days}>
-                    <span>{row.days}</span>
-                    <span>{row.time}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className={styles.practical}>
-              <h3 className={styles.sub}>Getting here</h3>
-              <p>{restaurant.transit}</p>
-              <p>{restaurant.parking}</p>
+
+            <div className={styles.visitDetails}>
+              <div>
+                <h3 className={styles.sub}>Dinner</h3>
+                <ul className={styles.hours}>
+                  {restaurant.hours.dinner.map((row) => (
+                    <li key={row.days}>
+                      <span>{row.days}</span>
+                      <span>{row.time}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h3 className={styles.sub}>After Dark</h3>
+                <ul className={styles.hours}>
+                  {restaurant.hours.afterDark.map((row) => (
+                    <li key={row.days}>
+                      <span>{row.days}</span>
+                      <span>{row.time}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className={styles.practical}>
+                <h3 className={styles.sub}>Getting here</h3>
+                <p>{restaurant.transit}</p>
+                <p>{restaurant.parking}</p>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="faq" className={`container ${styles.faq}`} aria-labelledby="faq-title">
-        <h2 id="faq-title">FAQ</h2>
-        <Accordion items={FAQ} />
-      </section>
+        <section id="faq" className={`container ${styles.faq}`} aria-labelledby="faq-title">
+          <h2 id="faq-title">FAQ</h2>
+          <Accordion items={FAQ} />
+        </section>
       </div>
 
       <ReservationCTA title="See you tonight." titleId="cta-title">

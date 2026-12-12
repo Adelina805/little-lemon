@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import ReservationCTA from '../components/home/ReservationCTA'
+import PageBanner from '../components/ui/PageBanner'
 import { getEventTemplates, getUpcomingEvents } from '../data/events'
 import { siteImages } from '../data/images'
 import styles from './AfterDarkPage.module.css'
@@ -20,23 +21,13 @@ export default function AfterDarkPage() {
   return (
     <>
       <div className={`page ${styles.page}`}>
-        <section className={styles.hero}>
-          <img
-            src={siteImages.nightlife}
-            alt="Concert crowd under colorful stage lights"
-            width={1400}
-            height={933}
-            className={styles.heroImg}
-          />
-          <div className={styles.heroOverlay} />
-          <div className={`container ${styles.heroCopy}`}>
-            <h1 className="neon-flicker">When the kitchen gets louder.</h1>
-            <p className="lede">
-              Dinner stays. The volume rises. Recurring sessions, late plates, and a lounge built for
-              Chicago nights.
-            </p>
-          </div>
-        </section>
+        <PageBanner
+          image={siteImages.nightlife}
+          alt="Concert crowd under colorful stage lights"
+          title="When the kitchen gets louder."
+          lede="Dinner stays. The volume rises. Recurring sessions, late plates, and a lounge for Chicago nights."
+          objectPosition="center 30%"
+        />
 
         <div className={`container ${styles.content}`}>
           <div className={styles.filters} role="toolbar" aria-label="Filter events by genre">

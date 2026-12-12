@@ -2,7 +2,9 @@ import { useEffect } from 'react'
 import BookingForm from '../components/booking/BookingForm'
 import BookingSummary from '../components/booking/BookingSummary'
 import LimeMascot from '../components/brand/LimeMascot'
+import PageBanner from '../components/ui/PageBanner'
 import { useBooking } from '../context/BookingContext'
+import { siteImages } from '../data/images'
 import styles from './BookingPage.module.css'
 
 export default function BookingPage() {
@@ -14,13 +16,13 @@ export default function BookingPage() {
 
   return (
     <div className={`page ${styles.page}`}>
-      <div className={`container ${styles.hero}`}>
-        <h1 className="neon-flicker">You bring the crew. We&apos;ll bring the noise.</h1>
-        <p className="lede">
-          Pick a date, grab an open time, and lock in your table. Availability changes by day,
-          powered by the course-compatible booking API (deterministic demo data).
-        </p>
-      </div>
+      <PageBanner
+        image={siteImages.interior}
+        alt="Dim restaurant dining room with banquettes and warm lighting"
+        title="You bring the crew. We'll bring the noise."
+        lede="Pick a date, grab an open time, and lock in your table. Demo availability changes by day."
+        objectPosition="center 45%"
+      />
 
       <div className={`container ${styles.layout}`}>
         <div className={styles.formCol}>

@@ -1,14 +1,6 @@
 .page {
+  padding-top: 0;
   padding-bottom: var(--space-9);
-}
-
-.hero {
-  padding-block: var(--space-7) var(--space-5);
-}
-
-.hero h1 {
-  max-width: 16ch;
-  margin-bottom: var(--space-4);
 }
 
 .layout {

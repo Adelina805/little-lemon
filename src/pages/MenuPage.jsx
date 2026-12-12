@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from 'react'
 import ReservationCTA from '../components/home/ReservationCTA'
 import MenuFilters from '../components/menu/MenuFilters'
 import MenuItem from '../components/menu/MenuItem'
+import PageBanner from '../components/ui/PageBanner'
 import { filterMenuItems, groupFilteredMenuItems } from '../data/menu'
+import { siteImages } from '../data/images'
 import styles from './MenuPage.module.css'
 
 const initialFilters = {
@@ -30,13 +32,13 @@ export default function MenuPage() {
   return (
     <>
       <div className={`page ${styles.page}`}>
-        <div className={`container ${styles.hero}`}>
-          <h1 className="neon-flicker">Good taste. Bad influence.</h1>
-          <p className="lede">
-            A printed-menu energy crossed with a music zine. Filter by diet, search by craving, or add
-            items for a simulated pickup. No payment, no pressure.
-          </p>
-        </div>
+        <PageBanner
+          image={siteImages.chicken}
+          alt="Crispy fried chicken on a wooden board"
+          title="Good taste. Bad influence."
+          lede="Filter by diet, search by craving, or build a simulated pickup. No payment, no pressure."
+          objectPosition="center 40%"
+        />
 
         <div className="container">
           <MenuFilters
