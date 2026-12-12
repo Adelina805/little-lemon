@@ -7,13 +7,15 @@
   text-align: center;
 }
 
-.hero h1,
-.hero .lede {
+.hero h1 {
   margin-inline: auto;
+  margin-bottom: var(--space-4);
 }
 
-.hero .lede {
+.hero :global(.lede) {
+  margin-inline: auto;
   max-width: 42ch;
+  text-align: center;
 }
 
 .actions {
