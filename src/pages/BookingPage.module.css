@@ -18,9 +18,14 @@
   align-items: start;
 }
 
+.formCol {
+  min-width: 0;
+}
+
 .side {
   display: grid;
   gap: var(--space-5);
+  min-width: 0;
 }
 
 .mascot {

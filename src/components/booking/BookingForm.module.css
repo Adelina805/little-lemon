@@ -1,6 +1,7 @@
 .form {
   display: grid;
   gap: var(--space-6);
+  min-width: 0;
 }
 
 .fieldset {
@@ -9,6 +10,7 @@
   display: grid;
   gap: var(--space-5);
   background: rgba(21, 25, 21, 0.65);
+  min-width: 0;
 }
 
 .fieldset legend {
@@ -23,7 +25,8 @@
 .row {
   display: grid;
   gap: var(--space-4);
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-width: 0;
 }
 
 .labelLike {
@@ -43,7 +46,11 @@
 }
 
 @media (max-width: 700px) {
+  .fieldset {
+    padding: var(--space-4);
+  }
+
   .row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
