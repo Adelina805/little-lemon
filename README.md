@@ -8,9 +8,9 @@ Loud Lime is an original creative reinterpretation of Little Lemon, developed fo
 
 ## Live site
 
-**Expected GitHub Pages URL:** [https://adelina805.github.io/little-lemon/](https://adelina805.github.io/little-lemon/)
+**Live site:** [https://adelina805.github.io/little-lemon/](https://adelina805.github.io/little-lemon/)
 
-The deployment URL is confirmed after GitHub Pages is enabled and the Actions workflow succeeds.
+Verified after successful GitHub Actions deployment (lint + tests + build + Pages).
 
 ## Screenshots
 
