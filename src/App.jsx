@@ -10,7 +10,6 @@ import HomePage from './pages/HomePage'
 const MenuPage = lazy(() => import('./pages/MenuPage'))
 const AfterDarkPage = lazy(() => import('./pages/AfterDarkPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
-const ContactPage = lazy(() => import('./pages/ContactPage'))
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 
 function RouteFallback() {
@@ -36,7 +35,7 @@ export default function App() {
                 <Route path="confirmed" element={<ConfirmedBooking />} />
                 <Route path="after-dark" element={<AfterDarkPage />} />
                 <Route path="about" element={<AboutPage />} />
-                <Route path="visit" element={<ContactPage />} />
+                <Route path="visit" element={<Navigate to="/about?section=visit" replace />} />
                 <Route path="order" element={<Navigate to="/menu" replace />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Route>

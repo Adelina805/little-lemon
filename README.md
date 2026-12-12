@@ -32,7 +32,7 @@ Add screenshots after local visual QA / deployment:
 - Course-compatible table reservation system (`initializeTimes`, `updateTimes`, `fetchAPI`, `submitAPI`)
 - Confirmation ticket with `.ics` download and print
 - After Dark nightlife page with dynamic future event dates
-- About + Visit Us (FAQ accordion, fictional West Loop context)
+- About Us (story, visit info, FAQ accordion, fictional West Loop context)
 - Demo cart (localStorage, no payments) with checkout from the global cart drawer
 - Custom 404 with confused lime mascot
 - Accessibility-minded markup and keyboard flows

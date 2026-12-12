@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import { Link } from 'react-router-dom'
 import { useBooking } from '../../context/BookingContext'
 import {
   occasionOptions,
@@ -102,12 +103,13 @@ export default function BookingForm() {
               }
             />
             <p id={`${formId}-guests-hint`} className="field-hint">
-              Parties larger than {restaurant.maxOnlineGuests}: see private events on Visit Us.
+              Parties larger than {restaurant.maxOnlineGuests}: see{' '}
+              <Link to="/about?section=faq">private events on About Us</Link>.
             </p>
             {Number(form.guests) > restaurant.maxOnlineGuests ? (
               <p className="field-error" role="status">
-                For groups larger than {restaurant.maxOnlineGuests}, contact us about a private
-                event instead of booking online.
+                For groups larger than {restaurant.maxOnlineGuests}, see private event details on
+                About Us instead of booking online.
               </p>
             ) : null}
             {errors.guests ? (

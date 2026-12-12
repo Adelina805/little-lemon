@@ -1,74 +1,98 @@
 import { useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import Accordion from '../components/ui/Accordion'
+import Button from '../components/ui/Button'
 import LimeMascot from '../components/brand/LimeMascot'
 import { siteImages } from '../data/images'
 import { restaurant } from '../data/restaurant'
+import useSectionScroll from '../hooks/useSectionScroll'
 import styles from './AboutPage.module.css'
 
+const FAQ = [
+  {
+    question: 'Do I need a reservation?',
+    answer:
+      'Reservations are recommended for dinner, especially Thu–Sat. Walk-ins are welcome in the dining room and bar when tables are open. After Dark lounge seating can fill quickly on weekends.',
+  },
+  {
+    question: 'Can I book for a large group?',
+    answer: `Online booking supports 1–${restaurant.maxOnlineGuests} guests. Larger parties and buyouts are treated as private events in this demo. No real inquiries are processed through the site.`,
+  },
+  {
+    question: 'What about dietary requirements?',
+    answer:
+      'Vegetarian and vegan options are on the menu, with tags and filters to find them fast. Add special requests when you book. Allergen notes here are illustrative for this educational demo.',
+  },
+  {
+    question: 'What is After Dark?',
+    answer: (
+      <p>
+        Our late-night lounge program with recurring DJ sessions and late bites after dinner
+        service. See the{' '}
+        <Link to="/after-dark">After Dark</Link> page for the current lineup.
+      </p>
+    ),
+  },
+  {
+    question: 'Is there a dress code?',
+    answer: 'Come as you are. Stylish casual fits the room. No formal dress code.',
+  },
+  {
+    question: 'Is the restaurant accessible?',
+    answer: restaurant.accessibility,
+  },
+  {
+    question: 'Can I change my reservation?',
+    answer:
+      'In this demo, start a new reservation. A real restaurant would provide manage-booking links by email.',
+  },
+]
+
 export default function AboutPage() {
+  useSectionScroll()
+
   useEffect(() => {
-    document.title = 'About · Loud Lime'
+    document.title = 'About Us · Loud Lime'
   }, [])
 
   return (
     <div className={`page ${styles.page}`}>
-      <div className={`container ${styles.hero}`}>
-        <h1 className="neon-flicker">We were never good at being quiet.</h1>
-        <p className="lede">
-          Loud Lime started as a family table of Mediterranean recipes and grew into a Chicago
-          restaurant that refuses to separate dinner from nightlife.
-        </p>
-      </div>
-
-      <div className={`container ${styles.band}`}>
-        <img
-          src={siteImages.founders}
-          alt="Shared plates on a restaurant table under warm lighting"
-          width={1200}
-          height={800}
-          loading="eager"
-        />
-      </div>
-
-      <div className={`container ${styles.story}`}>
-        <p>
-          Mario and Adrian built Loud Lime around what they already loved: citrus-bright Mediterranean
-          cooking, warehouse rooms that feel alive, and music loud enough to make a weeknight feel like
-          an occasion. The kitchen keeps dinner service sharp. After dark, the room opens up: house
-          sets, guest DJs, late bites, and the good kind of chaos.
-        </p>
-        <p>
-          Everything on this site is fictional and educational. The founders, menu, and events are a
-          creative reinterpretation of Little Lemon for the Meta Front-End Developer Capstone, not a
-          real restaurant history.
-        </p>
-      </div>
-
-      <section className={`container ${styles.founders}`} aria-labelledby="founders-title">
-        <h2 id="founders-title">Founders</h2>
-        <div className={styles.founderGrid}>
-          {restaurant.founders.map((person) => (
-            <article key={person.name}>
-              <h3>{person.name}</h3>
-              <p className={styles.role}>{person.role}</p>
-              <p>{person.blurb}</p>
-            </article>
-          ))}
+      <section className={`container ${styles.story}`} aria-labelledby="story-title">
+        <div className={styles.storyCopy}>
+          <h1 id="story-title" className="neon-flicker">
+            We were never good at being quiet.
+          </h1>
+          <p>
+            Loud Lime grew out of Mediterranean family recipes that refused to stay polite: citrus
+            forward, herb bright, meant to be shared. In Chicago&apos;s West Loop, that table
+            turned into a dinner room that treats weeknights like occasions and keeps the energy
+            moving long after the last main course.
+          </p>
+          <p>
+            Mario runs the kitchen with the same stubborn standards he grew up with: nothing leaves
+            the pass unless it makes noise on the tongue. Adrian shapes the floor and the late
+            night, building a room where dinner slides into After Dark without losing the food.
+            Warehouse bones, loud music, and plates built for the long haul.
+          </p>
+          <p>
+            The cooking stays produce forward and citrus sharp: bold char, fresh herbs, and
+            shareable plates sturdy enough for last call. When the lights drop, house sets and
+            guest DJs take over, late bites keep coming, and the good kind of chaos takes the
+            room.
+          </p>
+        </div>
+        <div className={styles.storyMedia}>
+          <img
+            src={siteImages.founders}
+            alt="Shared plates on a restaurant table under warm lighting"
+            width={1200}
+            height={800}
+            loading="eager"
+          />
         </div>
       </section>
 
-      <section className={`container ${styles.split}`} aria-labelledby="philosophy-title">
-        <div>
-          <h2 id="philosophy-title">Culinary philosophy</h2>
-          <p>
-            Bold citrus, char, herbs, and shareable plates. We cook like the night might get longer:
-            fresh enough for dinner, sturdy enough for last call.
-          </p>
-          <h3>Sourcing</h3>
-          <p>
-            Produce-forward, Mediterranean pantry staples, and Chicago market energy. Descriptions here
-            are brand storytelling for a demo, not real supplier claims.
-          </p>
-        </div>
+      <div className={`container ${styles.band}`}>
         <img
           src={siteImages.kitchen}
           alt="Restaurant kitchen with stainless steel surfaces and cooks at work"
@@ -76,17 +100,88 @@ export default function AboutPage() {
           height={800}
           loading="lazy"
         />
+      </div>
+
+      <section
+        id="visit"
+        className={`container ${styles.visit}`}
+        aria-labelledby="visit-title"
+      >
+        <h2 id="visit-title" className="neon-flicker">
+          Find the noise.
+        </h2>
+        <div className={styles.visitGrid}>
+          <div className={styles.visitLocation}>
+            <p className={styles.mono}>
+              {restaurant.neighborhood}
+              <br />
+              {restaurant.city}, {restaurant.state}
+            </p>
+            <p className={styles.visitNote}>
+              A fictional West Loop / Fulton Market setting for the Loud Lime demo.
+            </p>
+            <figure className={styles.photo}>
+              <img
+                src={siteImages.chicagoNight}
+                alt="Chicago city skyline at night, West Loop / Fulton Market area atmosphere"
+                width={1400}
+                height={933}
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div className={styles.visitDetails}>
+            <div>
+              <h3 className={styles.sub}>Dinner</h3>
+              <ul className={styles.hours}>
+                {restaurant.hours.dinner.map((row) => (
+                  <li key={row.days}>
+                    <span>{row.days}</span>
+                    <span>{row.time}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className={styles.sub}>After Dark</h3>
+              <ul className={styles.hours}>
+                {restaurant.hours.afterDark.map((row) => (
+                  <li key={row.days}>
+                    <span>{row.days}</span>
+                    <span>{row.time}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className={styles.practical}>
+              <h3 className={styles.sub}>Getting here</h3>
+              <p>{restaurant.transit}</p>
+              <p>{restaurant.parking}</p>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section className={`container ${styles.mascotSection}`} aria-labelledby="mascot-title">
-        <LimeMascot variant="full" className={styles.mascot} decorative={false} alt="Loud Lime screaming lime mascot" />
-        <div>
-          <h2 id="mascot-title">Meet the screamer</h2>
-          <p>
-            Our mascot is a screaming lime sticker with zero indoor voice: equal parts vintage skate
-            graphic, punk flyer, and die-cut slap. You&apos;ll see it where it helps the brand land, not
-            on every section of every page.
-          </p>
+      <section id="faq" className={`container ${styles.faq}`} aria-labelledby="faq-title">
+        <h2 id="faq-title">FAQ</h2>
+        <Accordion items={FAQ} />
+      </section>
+
+      <section className={`container ${styles.cta}`} aria-labelledby="cta-title">
+        <LimeMascot
+          variant="full"
+          className={styles.mascot}
+          decorative={false}
+          alt="Loud Lime screaming lime mascot"
+        />
+        <div className={styles.ctaCopy}>
+          <h2 id="cta-title" className="neon-flicker">
+            See you tonight.
+          </h2>
+          <Button to="/reservations" variant="primary">
+            Reserve a Table
+          </Button>
         </div>
       </section>
     </div>

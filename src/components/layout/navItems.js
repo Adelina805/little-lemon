@@ -3,8 +3,7 @@ export const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
   { to: '/menu', label: 'Menu' },
   { to: '/after-dark', label: 'After Dark' },
-  { to: '/about', label: 'About' },
-  { to: '/visit', label: 'Visit Us' },
+  { to: '/about', label: 'About Us' },
 ]
 
 /** Paths where the sticky cart bottom bar should be hidden. */

@@ -54,7 +54,9 @@ export default function Footer() {
         <p>{restaurant.demoDisclaimer}</p>
         <p>
           © {new Date().getFullYear()} Loud Lime demo ·{' '}
-          <Link to="/visit">Visit info</Link> ·{' '}
+          <Link to="/about?section=visit">Opening Hours</Link> ·{' '}
+          <Link to="/about?section=visit">Visit Us</Link> ·{' '}
+          <Link to="/about?section=faq">FAQs</Link> ·{' '}
           <a href="https://github.com/Adelina805/little-lemon/blob/main/ASSET_CREDITS.md">
             Asset credits
           </a>

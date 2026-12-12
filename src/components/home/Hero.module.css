@@ -102,27 +102,6 @@
   border: 2px solid var(--color-midnight);
 }
 
-.scroll {
-  position: absolute;
-  left: 50%;
-  bottom: 1.25rem;
-  transform: translateX(-50%);
-  z-index: 2;
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.15rem;
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.scroll:hover {
-  color: var(--accent);
-}
-
 @media (max-width: 900px) {
   .content {
     grid-template-columns: 1fr;

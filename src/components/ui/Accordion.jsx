@@ -39,7 +39,7 @@ export default function Accordion({ items }) {
               hidden={!isOpen}
               className={styles.panel}
             >
-              <p>{item.answer}</p>
+              {typeof item.answer === 'string' ? <p>{item.answer}</p> : item.answer}
             </div>
           </div>
         )

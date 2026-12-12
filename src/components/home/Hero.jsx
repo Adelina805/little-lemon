@@ -1,4 +1,3 @@
-import { ChevronDown } from 'lucide-react'
 import Button from '../ui/Button'
 import LimeMascot from '../brand/LimeMascot'
 import { siteImages } from '../../data/images'
@@ -47,11 +46,6 @@ export default function Hero() {
           </p>
         </div>
       </div>
-
-      <a href="#featured" className={styles.scroll} aria-label="Scroll to featured dishes">
-        <ChevronDown size={22} aria-hidden="true" />
-        <span>Scroll</span>
-      </a>
     </section>
   )
 }

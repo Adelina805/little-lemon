@@ -47,8 +47,8 @@ This persona is a design tool, not the result of conducted interviews.
 - `/reservations` Booking
 - `/confirmed` Confirmation
 - `/after-dark` Nightlife
-- `/about` About
-- `/visit` Visit Us / FAQ
+- `/about` About Us (story, visit info, FAQ)
+- `/visit` Redirects to `/about?section=visit`
 - `/order` Redirects to `/menu`
 - `/*` Custom 404
 

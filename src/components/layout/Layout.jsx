@@ -41,8 +41,11 @@ export default function Layout() {
     if (main) {
       main.focus({ preventScroll: true })
     }
-    window.scrollTo(0, 0)
-  }, [location.pathname, lastOrder])
+    const section = new URLSearchParams(location.search).get('section')
+    if (!section) {
+      window.scrollTo(0, 0)
+    }
+  }, [location.pathname, location.search, lastOrder])
 
   return (
     <div className={styles.shell}>

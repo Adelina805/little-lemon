@@ -2,96 +2,146 @@
   padding-bottom: var(--space-9);
 }
 
-.hero {
-  padding-block: var(--space-7) var(--space-5);
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-7);
+  align-items: center;
+  padding-block: var(--space-7) var(--space-6);
 }
 
-.hero h1 {
+.storyCopy h1 {
   max-width: 14ch;
+  margin-bottom: var(--space-5);
+}
+
+.storyCopy p {
+  color: var(--text-muted);
+  font-size: var(--text-lg);
   margin-bottom: var(--space-4);
+}
+
+.storyCopy p:last-child {
+  margin-bottom: 0;
+}
+
+.storyMedia img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--color-border);
+}
+
+.band {
+  margin-bottom: var(--space-8);
 }
 
 .band img {
   width: 100%;
-  max-height: 520px;
+  max-height: 480px;
   object-fit: cover;
+  display: block;
   border-block: 1px solid var(--color-border);
 }
 
-.story {
-  padding-block: var(--space-7);
-  display: grid;
-  gap: var(--space-4);
-  max-width: 62ch;
-  font-size: var(--text-lg);
-  color: var(--text-muted);
-}
-
-.founders {
+.visit {
+  scroll-margin-top: calc(var(--header-height) + var(--space-4));
   margin-bottom: var(--space-8);
 }
 
-.founders h2 {
-  margin-bottom: var(--space-5);
+.visit h2 {
+  margin-bottom: var(--space-6);
+  max-width: 12ch;
 }
 
-.founderGrid {
+.visitGrid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-7);
+  align-items: start;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  margin-bottom: var(--space-3);
+}
+
+.visitNote {
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.photo {
+  margin: 0;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.visitDetails {
+  display: grid;
   gap: var(--space-5);
 }
 
-.founderGrid article {
-  border-top: 2px solid var(--accent);
-  padding-top: var(--space-4);
-}
-
-.role {
+.sub {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
-  margin: var(--space-2) 0 var(--space-3);
+  margin: 0 0 var(--space-3);
 }
 
-.split {
+.hours {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-6);
-  align-items: center;
-  margin-bottom: var(--space-8);
+  gap: var(--space-2);
 }
 
-.split h2 {
+.hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  border-bottom: 1px dashed var(--color-border);
+  padding-bottom: var(--space-2);
+}
+
+.practical p {
+  color: var(--text-muted);
   margin-bottom: var(--space-3);
 }
 
-.split h3 {
-  margin-top: var(--space-5);
-  margin-bottom: var(--space-2);
-  color: var(--accent);
+.practical p:last-child {
+  margin-bottom: 0;
 }
 
-.split p {
-  color: var(--text-muted);
-  max-width: 42ch;
+.faq {
+  scroll-margin-top: calc(var(--header-height) + var(--space-4));
+  margin-bottom: var(--space-8);
 }
 
-.split img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+.faq h2 {
+  margin-bottom: var(--space-4);
 }
 
-.mascotSection {
+.cta {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: minmax(140px, 200px) 1fr;
   gap: var(--space-6);
   align-items: center;
-  border: 1px solid var(--color-border);
-  padding: var(--space-6);
-  background: var(--color-charcoal);
+  padding-block: var(--space-7);
+  border-top: 1px solid var(--color-border);
 }
 
 .mascot {
@@ -101,10 +151,23 @@
   filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35));
 }
 
-@media (max-width: 800px) {
-  .founderGrid,
-  .split,
-  .mascotSection {
+.ctaCopy h2 {
+  margin-bottom: var(--space-5);
+  max-width: 10ch;
+}
+
+@media (max-width: 860px) {
+  .story,
+  .visitGrid,
+  .cta {
     grid-template-columns: 1fr;
+  }
+
+  .storyMedia img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .mascot {
+    max-width: 180px;
   }
 }

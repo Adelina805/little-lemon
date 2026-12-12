@@ -91,10 +91,10 @@ export default function AfterDarkPage() {
         <section className={styles.private} aria-labelledby="private-events">
           <h2 id="private-events">Private events</h2>
           <p>
-            For buyouts and groups larger than 10, use the Visit Us page for demo contact details.
+            For buyouts and groups larger than 10, see the About Us FAQs for private event details.
             No real inquiries are processed through this site.
           </p>
-          <Button to="/visit" variant="secondary">
+          <Button to="/about?section=faq" variant="secondary">
             Private event info
           </Button>
         </section>
