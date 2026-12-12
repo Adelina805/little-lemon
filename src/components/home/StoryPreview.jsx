@@ -11,8 +11,8 @@ export default function StoryPreview() {
           <img
             src={siteImages.interior}
             alt="Warm restaurant dining room with low lighting and set tables"
-            width={1200}
-            height={800}
+            width={550}
+            height={500}
             loading="lazy"
           />
           <p className={styles.caption} aria-hidden="true">

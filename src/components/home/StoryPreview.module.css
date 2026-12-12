@@ -12,12 +12,18 @@
 
 .media {
   position: relative;
+  width: 550px;
+  max-width: 100%;
 }
 
 .media img {
-  width: 100%;
-  aspect-ratio: 5 / 4;
+  width: 550px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 550 / 500;
   object-fit: cover;
+  display: block;
+  border: 2px solid var(--color-muted);
 }
 
 .caption {
@@ -38,6 +44,15 @@
 @media (max-width: 860px) {
   .grid {
     grid-template-columns: 1fr;
+  }
+
+  .media {
+    width: min(550px, 100%);
+    justify-self: start;
+  }
+
+  .media img {
+    height: auto;
   }
 
   .caption {
