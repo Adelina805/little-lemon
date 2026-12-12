@@ -61,9 +61,9 @@ export default function AboutPage() {
         <PageBanner
           image={siteImages.founders}
           alt="Shared plates on a restaurant table under warm lighting"
-          title="We were never good at being quiet."
+          title="Never good at being quiet."
           lede="Mediterranean recipes that refused to stay polite: citrus forward, herb bright, built for Chicago nights."
-          objectPosition="center 55%"
+          objectPosition="center 80%"
         />
 
         <section className={`container ${styles.story}`} aria-labelledby="story-title">

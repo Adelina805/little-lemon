@@ -26,7 +26,7 @@ export default function AfterDarkPage() {
           alt="Concert crowd under colorful stage lights"
           title="When the kitchen gets louder."
           lede="Dinner stays. The volume rises. Recurring sessions, late plates, and a lounge for Chicago nights."
-          objectPosition="center 30%"
+          objectPosition="center 55%"
         />
 
         <div className={`container ${styles.content}`}>
