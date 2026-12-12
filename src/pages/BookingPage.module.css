@@ -18,6 +18,8 @@
   display: grid;
   gap: var(--space-5);
   min-width: 0;
+  position: sticky;
+  top: calc(var(--glow-top) + var(--space-4));
 }
 
 .mascot {
@@ -32,6 +34,10 @@
 @media (max-width: 900px) {
   .layout {
     grid-template-columns: 1fr;
+  }
+
+  .side {
+    position: static;
   }
 
   .mascot {

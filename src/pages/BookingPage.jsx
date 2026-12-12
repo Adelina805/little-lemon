@@ -19,7 +19,7 @@ export default function BookingPage() {
       <PageBanner
         image={siteImages.interior}
         alt="Dim restaurant dining room with banquettes and warm lighting"
-        title="You bring the crew. We'll bring the noise."
+        title="Bring the crew. Make some noise."
         lede="Pick a date, grab an open time, and lock in your table. Demo availability changes by day."
         objectPosition="center 45%"
       />
