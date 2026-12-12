@@ -62,7 +62,7 @@ export default function AboutPage() {
           image={siteImages.founders}
           alt="Shared plates on a restaurant table under warm lighting"
           title="We were never good at being quiet."
-          lede="Mediterranean recipes that refused to stay polite — citrus forward, herb bright, built for Chicago nights."
+          lede="Mediterranean recipes that refused to stay polite: citrus forward, herb bright, built for Chicago nights."
           objectPosition="center 55%"
         />
 
