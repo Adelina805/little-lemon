@@ -6,7 +6,7 @@ import { formatUSD } from '../../utils/currency'
 import styles from './FeaturedMenu.module.css'
 
 export default function FeaturedMenu() {
-  const items = getFeaturedItems(4)
+  const items = getFeaturedItems(6)
 
   return (
     <section id="featured" className={`section ${styles.section}`} aria-labelledby="featured-title">

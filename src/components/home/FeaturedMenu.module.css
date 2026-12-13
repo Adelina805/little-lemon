@@ -4,8 +4,8 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: var(--space-6) var(--space-5);
+  grid-template-columns: 1.15fr 1fr 1.05fr;
+  gap: var(--space-6) var(--space-4);
 }
 
 .card {
@@ -14,11 +14,23 @@
 }
 
 .pos1 {
-  margin-top: var(--space-8);
+  margin-top: var(--space-7);
 }
 
 .pos2 {
-  margin-top: calc(var(--space-8) * -0.35);
+  margin-top: calc(var(--space-8) * -0.25);
+}
+
+.pos3 {
+  margin-top: var(--space-5);
+}
+
+.pos4 {
+  margin-top: calc(var(--space-8) * -0.15);
+}
+
+.pos5 {
+  margin-top: var(--space-6);
 }
 
 .media {
@@ -93,13 +105,16 @@
   border-bottom: 1px solid var(--accent);
 }
 
-@media (max-width: 800px) {
+@media (max-width: 720px) {
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 
   .pos1,
-  .pos2 {
+  .pos2,
+  .pos3,
+  .pos4,
+  .pos5 {
     margin-top: 0;
   }
 }
