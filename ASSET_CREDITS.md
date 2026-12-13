@@ -32,6 +32,29 @@ This project is an educational Meta Front-End Developer Capstone demonstration. 
 
 Creator names on Unsplash may change; visit the linked photo pages for current attribution details.
 
+## AI-generated menu photography
+
+Additional menu item photos were generated for this project so each dish and drink has a unique image:
+
+| File | Subject |
+| --- | --- |
+| `src/assets/images/food-olives.jpg` | Warm Castelvetrano olives with citrus peel |
+| `src/assets/images/food-shrimp.jpg` | Charred shrimp with chili-lime butter |
+| `src/assets/images/food-shawarma.jpg` | Chicken shawarma wrap |
+| `src/assets/images/food-cauliflower.jpg` | Roasted cauliflower steak with tahini |
+| `src/assets/images/food-fish.jpg` | Pan-roasted sea bass with citrus sauce |
+| `src/assets/images/food-broccolini.jpg` | Charred broccolini with lemon and chili |
+| `src/assets/images/food-slaw.jpg` | Shredded citrus cabbage slaw |
+| `src/assets/images/food-baklava.jpg` | Pistachio baklava with chocolate drizzle |
+| `src/assets/images/food-brownie.jpg` | Salted chocolate brownie with ice cream |
+| `src/assets/images/drink-last-call.jpg` | Bourbon cocktail with orange oil |
+| `src/assets/images/drink-limewire.jpg` | Yuzu-lime vodka tonic |
+| `src/assets/images/drink-static.jpg` | Mezcal grapefruit cocktail with chili salt |
+| `src/assets/images/drink-silent.jpg` | Mint-lime soda mocktail |
+| `src/assets/images/drink-soft.jpg` | Hibiscus ginger sparkling drink |
+| `src/assets/images/drink-citrus.jpg` | Fresh lime and orange blossom tonic |
+| `src/assets/images/drink-club.jpg` | Pineapple coconut chili-rim mocktail |
+
 ## Brand artwork
 
 Original SVG logos and the skate-sticker screaming lime mascot were created for this project:

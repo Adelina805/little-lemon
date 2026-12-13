@@ -7,42 +7,58 @@ import foodFalafel from '../assets/images/food-falafel.jpg'
 import foodBurger from '../assets/images/food-burger.jpg'
 import foodDessert from '../assets/images/food-dessert.jpg'
 import foodHalloumi from '../assets/images/food-halloumi.jpg'
+import foodOlives from '../assets/images/food-olives.jpg'
+import foodShrimp from '../assets/images/food-shrimp.jpg'
+import foodShawarma from '../assets/images/food-shawarma.jpg'
+import foodCauliflower from '../assets/images/food-cauliflower.jpg'
+import foodFish from '../assets/images/food-fish.jpg'
+import foodBroccolini from '../assets/images/food-broccolini.jpg'
+import foodSlaw from '../assets/images/food-slaw.jpg'
+import foodBaklava from '../assets/images/food-baklava.jpg'
+import foodBrownie from '../assets/images/food-brownie.jpg'
 import interior from '../assets/images/interior.jpg'
 import cocktail from '../assets/images/cocktail.jpg'
 import nightlife from '../assets/images/nightlife.jpg'
 import kitchen from '../assets/images/kitchen.jpg'
 import founders from '../assets/images/founders.jpg'
 import drinkClose from '../assets/images/drink-close.jpg'
+import drinkLastCall from '../assets/images/drink-last-call.jpg'
+import drinkLimewire from '../assets/images/drink-limewire.jpg'
+import drinkStatic from '../assets/images/drink-static.jpg'
+import drinkSilent from '../assets/images/drink-silent.jpg'
+import drinkSoft from '../assets/images/drink-soft.jpg'
+import drinkCitrus from '../assets/images/drink-citrus.jpg'
+import drinkClub from '../assets/images/drink-club.jpg'
 import chicagoNight from '../assets/images/chicago-night.jpg'
 
 /** Map menu image keys → imported local assets. */
 export const menuImages = {
   hummus: foodHummus,
   halloumi: foodHalloumi,
-  olives: foodHummus,
+  olives: foodOlives,
   falafel: foodFalafel,
-  shrimp: cocktail,
+  shrimp: foodShrimp,
   chicken: foodChicken,
   lamb: foodLamb,
-  shawarma: foodChicken,
-  cauliflower: foodFalafel,
+  shawarma: foodShawarma,
+  cauliflower: foodCauliflower,
   burger: foodBurger,
-  fish: foodLamb,
+  fish: foodFish,
   fries: foodFries,
-  broccolini: foodFalafel,
-  slaw: foodHummus,
+  broccolini: foodBroccolini,
+  slaw: foodSlaw,
   pie: foodDessert,
-  baklava: foodDessert,
-  brownie: foodDessert,
+  baklava: foodBaklava,
+  brownie: foodBrownie,
   'cocktail-screamer': cocktail,
   'cocktail-green': drinkClose,
-  'cocktail-last': cocktail,
-  'cocktail-limewire': drinkClose,
-  'cocktail-static': cocktail,
-  'zero-silent': drinkClose,
-  'zero-soft': drinkClose,
-  'zero-citrus': drinkClose,
-  'zero-club': drinkClose,
+  'cocktail-last': drinkLastCall,
+  'cocktail-limewire': drinkLimewire,
+  'cocktail-static': drinkStatic,
+  'zero-silent': drinkSilent,
+  'zero-soft': drinkSoft,
+  'zero-citrus': drinkCitrus,
+  'zero-club': drinkClub,
 }
 
 export const siteImages = {
