@@ -4,7 +4,7 @@
 
 **Do not use em dashes (—) in sentences.** Prefer commas, periods, colons, parentheses, or a short rewrite.
 
-Photography used in **Loud Lime** was downloaded locally from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license), which allows free use including commercial and non-commercial projects without permission.
+Photography used in **Loud Lime** was downloaded locally from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license) and from [Pexels](https://www.pexels.com) under the [Pexels License](https://www.pexels.com/license/). Both allow free use including commercial and non-commercial projects without permission.
 
 This project is an educational Meta Front-End Developer Capstone demonstration. Restaurant content is fictional.
 
@@ -14,7 +14,7 @@ This project is an educational Meta Front-End Developer Capstone demonstration. 
 | --- | --- | --- |
 | `src/assets/images/hero-restaurant.jpg` | Dim restaurant / bar interior | [Unsplash photo 1514933651103-005eec06c04b](https://unsplash.com/photos/1514933651103-005eec06c04b) |
 | `src/assets/images/interior.jpg` | Restaurant dining room | [Unsplash photo 1517248135467-4c7edcad34c4](https://unsplash.com/photos/1517248135467-4c7edcad34c4) |
-| `src/assets/images/kitchen.jpg` | Restaurant kitchen | [Unsplash photo 1556910103-1c02745aae4d](https://unsplash.com/photos/1556910103-1c02745aae4d) |
+| `src/assets/images/kitchen.jpg` | Male chef plating pasta in a professional kitchen (extended to 4:3) | [Unsplash photo iv6yNy7oBqQ](https://unsplash.com/photos/man-cooking-in-kitchen-iv6yNy7oBqQ) by Elevate |
 | `src/assets/images/founders.jpg` | Shared table / plated food | [Unsplash photo 1414235077428-338989a2e8c0](https://unsplash.com/photos/1414235077428-338989a2e8c0) |
 | `src/assets/images/nightlife.jpg` | Nightlife / crowd lights | [Unsplash photo 1493225457124-a3eb161ffa5f](https://unsplash.com/photos/1493225457124-a3eb161ffa5f) |
 | `src/assets/images/chicago-night.jpg` | City night skyline atmosphere | [Unsplash photo 1494522855154-9297ac14b55f](https://unsplash.com/photos/1494522855154-9297ac14b55f) |
@@ -30,7 +30,7 @@ This project is an educational Meta Front-End Developer Capstone demonstration. 
 | `src/assets/images/drink-close.jpg` | Drink close-up | [Unsplash photo 1551024709-8f23befc6f87](https://unsplash.com/photos/1551024709-8f23befc6f87) |
 | `public/og-preview.jpg` | Social preview (hero derivative) | Same source as hero-restaurant |
 
-Creator names on Unsplash may change; visit the linked photo pages for current attribution details.
+Creator names on Unsplash or Pexels may change; visit the linked photo pages for current attribution details.
 
 ## AI-generated menu photography
 

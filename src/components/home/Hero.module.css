@@ -60,7 +60,7 @@
 
 .support {
   color: var(--text-muted);
-  max-width: 36ch;
+  max-width: 38ch;
   margin-bottom: var(--space-5);
   font-size: var(--text-lg);
 }
