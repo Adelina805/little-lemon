@@ -6,7 +6,6 @@ import styles from './ReservationTicket.module.css'
 export default function ReservationTicket({ booking }) {
   return (
     <article className={`${styles.ticket} ticket-reveal`} aria-label="Reservation confirmation ticket">
-      <div className={styles.perforation} aria-hidden="true" />
       <div className={styles.top}>
         <div>
           <p className={styles.brand}>LOUD LIME</p>
@@ -16,6 +15,8 @@ export default function ReservationTicket({ booking }) {
       </div>
 
       <h2 className={styles.ref}>{booking.reference}</h2>
+
+      <div className={styles.perforation} aria-hidden="true" />
 
       <dl className={styles.grid}>
         <div>
