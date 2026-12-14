@@ -68,7 +68,7 @@ export default function AboutPage() {
           alt="Shared plates on a restaurant table under warm lighting"
           title="Never good at being quiet."
           lede="Mediterranean recipes that refused to stay polite: citrus forward, herb bright, built for Chicago nights."
-          objectPosition="center 80%"
+          objectPosition="center calc(45% - 100px)"
         />
 
         <section className={`container ${styles.story}`} aria-labelledby="story-title">
