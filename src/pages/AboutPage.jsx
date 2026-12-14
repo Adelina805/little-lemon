@@ -88,11 +88,6 @@ export default function AboutPage() {
                 night, so dinner slides into After Dark without losing the food: warehouse bones, loud
                 music, and plates built for last call.
               </p>
-              <p>
-                This site is an educational portfolio demo for the Meta Front-End Developer Capstone:
-                an original creative reinterpretation of the Little Lemon restaurant brief, not a real
-                restaurant.
-              </p>
             </div>
             <div className={styles.storyMedia}>
               <img
