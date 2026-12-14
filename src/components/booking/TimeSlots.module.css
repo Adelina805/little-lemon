@@ -32,7 +32,7 @@
   border-color: var(--accent);
 }
 
-.selected {
+.slot.selected {
   background: var(--accent);
   color: var(--accent-text);
   border-color: var(--accent);

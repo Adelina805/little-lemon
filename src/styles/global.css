@@ -173,7 +173,7 @@ body {
   min-width: 0;
 }
 
-.field label {
+.field > label {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.1em;
