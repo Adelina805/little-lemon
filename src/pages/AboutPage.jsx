@@ -1,10 +1,10 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import Accordion from '../components/ui/Accordion'
 import PageBanner from '../components/ui/PageBanner'
 import ReservationCTA from '../components/home/ReservationCTA'
 import { siteImages } from '../data/images'
 import { restaurant } from '../data/restaurant'
+import useDocumentMeta from '../hooks/useDocumentMeta'
 import useSectionScroll from '../hooks/useSectionScroll'
 import styles from './AboutPage.module.css'
 
@@ -46,14 +46,19 @@ const FAQ = [
     answer:
       'In this demo, start a new reservation. A real restaurant would provide manage-booking links by email.',
   },
+  {
+    question: 'Is Loud Lime a real restaurant?',
+    answer:
+      'No. Loud Lime is a fictional Chicago concept built as a Meta Front-End Developer Capstone project, reinterpreting the Little Lemon reservation brief with an original nightlife identity. Nothing here processes real bookings or payments.',
+  },
 ]
 
 export default function AboutPage() {
   useSectionScroll()
-
-  useEffect(() => {
-    document.title = 'About Us · Loud Lime'
-  }, [])
+  useDocumentMeta(
+    'About Us · Loud Lime · Little Lemon Capstone',
+    'About Loud Lime: a Meta Front-End Developer Capstone reinterpretation of Little Lemon. Story, West Loop visit info, FAQ, and educational demo disclaimer.',
+  )
 
   return (
     <>
@@ -82,6 +87,11 @@ export default function AboutPage() {
                 the pass unless it makes noise on the tongue. Adrian shapes the floor and the late
                 night, so dinner slides into After Dark without losing the food: warehouse bones, loud
                 music, and plates built for last call.
+              </p>
+              <p>
+                This site is an educational portfolio demo for the Meta Front-End Developer Capstone:
+                an original creative reinterpretation of the Little Lemon restaurant brief, not a real
+                restaurant.
               </p>
             </div>
             <div className={styles.storyMedia}>

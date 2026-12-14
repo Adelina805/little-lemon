@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import ReservationCTA from '../components/home/ReservationCTA'
 import MenuFilters from '../components/menu/MenuFilters'
 import MenuItem from '../components/menu/MenuItem'
 import PageBanner from '../components/ui/PageBanner'
 import { filterMenuItems, groupFilteredMenuItems } from '../data/menu'
 import { siteImages } from '../data/images'
+import useDocumentMeta from '../hooks/useDocumentMeta'
 import styles from './MenuPage.module.css'
 
 const initialFilters = {
@@ -18,9 +19,10 @@ const initialFilters = {
 export default function MenuPage() {
   const [filters, setFilters] = useState(initialFilters)
 
-  useEffect(() => {
-    document.title = 'Menu · Loud Lime'
-  }, [])
+  useDocumentMeta(
+    'Menu · Loud Lime',
+    'Browse the Loud Lime menu: Mediterranean street food, citrus-forward plates, drinks, and dietary filters. Part of the Little Lemon Meta Capstone demo.',
+  )
 
   const items = useMemo(() => filterMenuItems(filters), [filters])
 

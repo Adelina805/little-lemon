@@ -1,12 +1,13 @@
-import { useEffect } from 'react'
 import LimeMascot from '../components/brand/LimeMascot'
 import Button from '../components/ui/Button'
+import useDocumentMeta from '../hooks/useDocumentMeta'
 import styles from './NotFoundPage.module.css'
 
 export default function NotFoundPage() {
-  useEffect(() => {
-    document.title = "You've lost the plot · Loud Lime"
-  }, [])
+  useDocumentMeta(
+    "You've lost the plot · Loud Lime",
+    'Page not found on the Loud Lime Meta Capstone demo. Head home or reserve a table.',
+  )
 
   return (
     <div className={`page container ${styles.page}`}>

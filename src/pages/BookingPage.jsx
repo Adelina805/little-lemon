@@ -1,18 +1,19 @@
-import { useEffect } from 'react'
 import BookingForm from '../components/booking/BookingForm'
 import BookingSummary from '../components/booking/BookingSummary'
 import LimeMascot from '../components/brand/LimeMascot'
 import PageBanner from '../components/ui/PageBanner'
 import { useBooking } from '../context/BookingContext'
 import { siteImages } from '../data/images'
+import useDocumentMeta from '../hooks/useDocumentMeta'
 import styles from './BookingPage.module.css'
 
 export default function BookingPage() {
   const { form } = useBooking()
 
-  useEffect(() => {
-    document.title = 'Reserve a Table · Loud Lime'
-  }, [])
+  useDocumentMeta(
+    'Reserve a Table · Loud Lime',
+    'Book a demo table at Loud Lime. Meta Front-End Developer Capstone reservation flow inspired by the Little Lemon brief. No real bookings are processed.',
+  )
 
   return (
     <div className={`page ${styles.page}`}>

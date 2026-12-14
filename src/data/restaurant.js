@@ -59,7 +59,7 @@ export const restaurant = {
   maxOnlineGuests: 10,
   bookingWindowDays: 90,
   demoDisclaimer:
-    'Loud Lime is a fictional restaurant created for the Meta Front-End Developer Capstone. Reservations and orders are demonstrations only. No real bookings, payments, or emails are processed.',
+    'Loud Lime is a fictional restaurant and creative reinterpretation of Little Lemon for the Meta Front-End Developer Capstone. Reservations and orders are demonstrations only. No real bookings, payments, or emails are processed.',
 }
 
 export const seatingOptions = [

@@ -1,20 +1,21 @@
-import { useEffect } from 'react'
 import { Printer, CalendarPlus } from 'lucide-react'
 import ReservationTicket from '../components/booking/ReservationTicket'
 import EmptyState from '../components/ui/EmptyState'
 import Button from '../components/ui/Button'
 import { useBooking } from '../context/BookingContext'
+import useDocumentMeta from '../hooks/useDocumentMeta'
 import { downloadICS } from '../utils/calendar'
 import styles from './ConfirmedBooking.module.css'
 
 export default function ConfirmedBooking() {
   const { confirmation } = useBooking()
 
-  useEffect(() => {
-    document.title = confirmation
-      ? `You're on the list · Loud Lime`
-      : 'No reservation found · Loud Lime'
-  }, [confirmation])
+  useDocumentMeta(
+    confirmation ? `You're on the list · Loud Lime` : 'No reservation found · Loud Lime',
+    confirmation
+      ? 'Your Loud Lime demo reservation is confirmed. Download a calendar file or print your ticket stub.'
+      : 'No Loud Lime demo reservation found on this page. Start a new booking from Reservations.',
+  )
 
   if (!confirmation) {
     return (

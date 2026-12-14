@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import ReservationCTA from '../components/home/ReservationCTA'
 import PageBanner from '../components/ui/PageBanner'
 import { getEventTemplates, getUpcomingEvents } from '../data/events'
 import { siteImages } from '../data/images'
+import useDocumentMeta from '../hooks/useDocumentMeta'
 import styles from './AfterDarkPage.module.css'
 
 export default function AfterDarkPage() {
@@ -11,9 +12,10 @@ export default function AfterDarkPage() {
   const upcoming = useMemo(() => getUpcomingEvents({ weeks: 2 }), [])
   const templates = getEventTemplates()
 
-  useEffect(() => {
-    document.title = 'After Dark · Loud Lime'
-  }, [])
+  useDocumentMeta(
+    'After Dark · Loud Lime',
+    'After Dark at Loud Lime: late-night lounge nights, guest DJs, and citrus-forward bites. Part of the Little Lemon Meta Capstone demo.',
+  )
 
   const filtered = upcoming.filter((event) => genre === 'all' || event.genre === genre)
   const genres = ['all', ...new Set(templates.map((e) => e.genre))]

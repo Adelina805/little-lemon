@@ -1,8 +1,8 @@
-import { useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Button from '../ui/Button'
 import EmptyState from '../ui/EmptyState'
 import { useCart } from '../../context/CartContext'
+import useDocumentMeta from '../../hooks/useDocumentMeta'
 import { formatUSD } from '../../utils/currency'
 import styles from './DemoOrderConfirm.module.css'
 
@@ -10,11 +10,12 @@ export default function DemoOrderConfirm() {
   const { lastOrder, clearLastOrder } = useCart()
   const navigate = useNavigate()
 
-  useEffect(() => {
-    document.title = lastOrder
-      ? 'Order received · Loud Lime'
-      : 'No order found · Loud Lime'
-  }, [lastOrder])
+  useDocumentMeta(
+    lastOrder ? 'Order received · Loud Lime' : 'No order found · Loud Lime',
+    lastOrder
+      ? 'Your Loud Lime demo pickup order was received. Educational Capstone checkout only: no payment was taken.'
+      : 'No Loud Lime demo order found on this page. Add items from the menu and check out to land here.',
+  )
 
   if (!lastOrder) {
     return (
