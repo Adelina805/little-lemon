@@ -109,7 +109,9 @@
   text-align: left;
 }
 
-.addPulse {
+.addPulse,
+.addPulse:hover,
+.addPulse:focus-visible {
   animation: menu-add-pulse 480ms var(--ease-snap);
   border-color: var(--accent);
   color: var(--accent-text);
