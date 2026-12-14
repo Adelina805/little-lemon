@@ -39,26 +39,37 @@
   position: relative;
   display: grid;
   gap: var(--space-4);
-  width: 68%;
+  width: 100%;
+  max-width: 30rem;
+  min-width: 0;
   justify-self: end;
+  margin-right: clamp(1rem, 3vw, 2.5rem);
+  padding-bottom: var(--space-3);
 }
 
 .media img {
-  width: 100%;
   height: auto;
   display: block;
+  max-width: 100%;
 }
 
 .cocktail {
+  width: 79%;
+  justify-self: start;
   outline: 2px solid var(--color-hot-pink);
   outline-offset: 0;
+  position: relative;
+  z-index: 1;
 }
 
 .offset {
-  width: 72% !important;
+  width: 64%;
   justify-self: end;
-  margin-top: calc(var(--space-6) * -1);
+  margin-top: calc(var(--space-8) * -0.9);
+  margin-right: calc(-0.75rem - 10px);
   border: 2px solid var(--accent);
+  position: relative;
+  z-index: 2;
 }
 
 @media (max-width: 860px) {
@@ -67,11 +78,19 @@
   }
 
   .media {
-    width: 80%;
+    width: 88%;
+    max-width: none;
     justify-self: center;
+    margin-right: 0;
+  }
+
+  .cocktail {
+    width: 79%;
   }
 
   .offset {
-    width: 85% !important;
+    width: 74%;
+    margin-top: calc(var(--space-7) * -0.75);
+    margin-right: calc(-0.5rem - 10px);
   }
 }
