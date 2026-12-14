@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://adelina805.github.io/little-lemon/sitemap.xml
+Sitemap: https://loudlime.adelinam.com/sitemap.xml

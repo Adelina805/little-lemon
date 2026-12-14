@@ -12,7 +12,9 @@ Loud Lime is an original creative reinterpretation of Little Lemon, developed fo
 
 ## Live site
 
-**Live site:** [https://adelina805.github.io/little-lemon/](https://adelina805.github.io/little-lemon/)
+**Live site:** [https://loudlime.adelinam.com/](https://loudlime.adelinam.com/)
+
+Custom subdomain for the existing GitHub Pages deployment. The previous project URL (`https://adelina805.github.io/little-lemon/`) redirects to the custom domain once DNS and Pages are configured.
 
 Verified after successful GitHub Actions deployment (lint + tests + build + Pages).
 
@@ -22,19 +24,19 @@ HashRouter links for every screen (and redirects). Local: `http://localhost:5173
 
 | Page | Live link |
 | --- | --- |
-| Home | [/#/](https://adelina805.github.io/little-lemon/#/) |
-| Menu | [/#/menu](https://adelina805.github.io/little-lemon/#/menu) |
-| Reservations | [/#/reservations](https://adelina805.github.io/little-lemon/#/reservations) |
-| Confirmation | [/#/confirmed](https://adelina805.github.io/little-lemon/#/confirmed) |
-| Order received | [/#/order-received](https://adelina805.github.io/little-lemon/#/order-received) |
-| After Dark | [/#/after-dark](https://adelina805.github.io/little-lemon/#/after-dark) |
-| About Us | [/#/about](https://adelina805.github.io/little-lemon/#/about) |
-| About · Visit | [/#/about?section=visit](https://adelina805.github.io/little-lemon/#/about?section=visit) |
-| About · FAQ | [/#/about?section=faq](https://adelina805.github.io/little-lemon/#/about?section=faq) |
-| 404 | [/#/not-a-page](https://adelina805.github.io/little-lemon/#/not-a-page) |
-| Redirect: booking → reservations | [/#/booking](https://adelina805.github.io/little-lemon/#/booking) |
-| Redirect: visit → about visit | [/#/visit](https://adelina805.github.io/little-lemon/#/visit) |
-| Redirect: order → menu | [/#/order](https://adelina805.github.io/little-lemon/#/order) |
+| Home | [/#/](https://loudlime.adelinam.com/#/) |
+| Menu | [/#/menu](https://loudlime.adelinam.com/#/menu) |
+| Reservations | [/#/reservations](https://loudlime.adelinam.com/#/reservations) |
+| Confirmation | [/#/confirmed](https://loudlime.adelinam.com/#/confirmed) |
+| Order received | [/#/order-received](https://loudlime.adelinam.com/#/order-received) |
+| After Dark | [/#/after-dark](https://loudlime.adelinam.com/#/after-dark) |
+| About Us | [/#/about](https://loudlime.adelinam.com/#/about) |
+| About · Visit | [/#/about?section=visit](https://loudlime.adelinam.com/#/about?section=visit) |
+| About · FAQ | [/#/about?section=faq](https://loudlime.adelinam.com/#/about?section=faq) |
+| 404 | [/#/not-a-page](https://loudlime.adelinam.com/#/not-a-page) |
+| Redirect: booking → reservations | [/#/booking](https://loudlime.adelinam.com/#/booking) |
+| Redirect: visit → about visit | [/#/visit](https://loudlime.adelinam.com/#/visit) |
+| Redirect: order → menu | [/#/order](https://loudlime.adelinam.com/#/order) |
 
 ## Screenshots
 
@@ -138,8 +140,10 @@ See [`ASSET_CREDITS.md`](ASSET_CREDITS.md).
 1. Push to `main`
 2. Enable GitHub Pages → **GitHub Actions** as source
 3. Workflow `.github/workflows/deploy.yml` runs lint, tests, build, and deploys `dist/`
-4. Vite `base` is `/little-lemon/` for this project Pages URL
-5. HashRouter avoids GitHub Pages deep-link 404s
+4. Custom domain: `loudlime.adelinam.com` (CNAME → `adelina805.github.io`)
+5. Vite `base` is `/` for the custom subdomain root (and local development)
+6. HashRouter avoids GitHub Pages deep-link 404s
+7. Custom domain is set in repository Pages settings (Actions deploy; no CNAME file required)
 
 ## Grading rubric mapping
 

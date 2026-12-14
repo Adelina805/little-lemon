@@ -1,10 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// GitHub Pages project site: https://adelina805.github.io/little-lemon/
+// Custom domain (loudlime.adelinam.com) and local dev both serve from root.
+// GitHub Pages redirects the project URL once the custom domain is configured.
 export default defineConfig({
   plugins: [react()],
-  base: '/little-lemon/',
+  base: '/',
   test: {
     globals: true,
     environment: 'jsdom',
