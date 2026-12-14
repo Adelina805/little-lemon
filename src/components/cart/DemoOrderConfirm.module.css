@@ -1,5 +1,6 @@
 .confirm {
-  padding-block: var(--space-9);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-9);
   display: grid;
   gap: var(--space-4);
   max-width: 40rem;

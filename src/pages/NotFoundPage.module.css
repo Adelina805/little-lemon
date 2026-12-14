@@ -5,7 +5,7 @@
   align-content: center;
   text-align: center;
   gap: var(--space-3);
-  padding-block: var(--space-9);
+  padding-bottom: var(--space-9);
 }
 
 .mascot {

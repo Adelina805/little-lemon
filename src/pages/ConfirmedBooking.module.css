@@ -1,9 +1,10 @@
 .page {
+  padding-top: 0;
   padding-bottom: var(--space-9);
 }
 
 .hero {
-  padding-block: var(--space-7) var(--space-5);
+  padding-block: var(--space-8) var(--space-5);
   text-align: center;
 }
 
@@ -27,7 +28,7 @@
 }
 
 .empty {
-  padding-block: var(--space-9);
+  padding-block: var(--space-8) var(--space-9);
 }
 
 .empty :global(.empty-state) {
