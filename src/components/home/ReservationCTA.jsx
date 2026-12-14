@@ -29,8 +29,10 @@ export default function ReservationCTA({
     <section className={sectionClass} aria-labelledby={titleId}>
       <div className={`container ${styles.inner}`}>
         <div className={styles.copy}>
-          <h2 id={titleId}>{title}</h2>
-          {typeof body === 'string' ? <p>{body}</p> : body}
+          <div className={styles.text}>
+            <h2 id={titleId}>{title}</h2>
+            {typeof body === 'string' ? <p>{body}</p> : body}
+          </div>
           <Button
             to={to}
             variant={inverted ? 'primary' : 'secondary'}

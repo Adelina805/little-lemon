@@ -51,10 +51,21 @@
   color: inherit;
 }
 
+.compact .copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
 .compact .copy p {
-  margin-bottom: var(--space-4);
+  margin-bottom: 0;
   font-size: var(--text-base);
   max-width: 52ch;
+}
+
+.compact .btn {
+  flex-shrink: 0;
 }
 
 .inverted .copy p {
@@ -89,6 +100,15 @@
   display: block;
   position: relative;
   z-index: 1;
+}
+
+@media (min-width: 801px) {
+  .compact .copy {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+  }
 }
 
 @media (max-width: 800px) {

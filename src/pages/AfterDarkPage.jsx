@@ -83,7 +83,7 @@ export default function AfterDarkPage() {
         compact
       >
         For buyouts and groups larger than 10, see the About Us FAQs for private event details. No
-        real inquiries are processed through this site.
+        real inquiries are processed on this site.
       </ReservationCTA>
 
       <ReservationCTA title="Late-night bites" titleId="late-bites">
