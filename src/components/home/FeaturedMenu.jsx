@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
 import SectionHeading from '../ui/SectionHeading'
-import { getFeaturedItems } from '../../data/menu'
+import { getHomeFeaturedItems } from '../../data/menu'
 import { getMenuImage } from '../../data/images'
 import { formatUSD } from '../../utils/currency'
 import styles from './FeaturedMenu.module.css'
 
 export default function FeaturedMenu() {
-  const items = getFeaturedItems(6)
+  const items = getHomeFeaturedItems()
 
   return (
     <section id="featured" className={`section ${styles.section}`} aria-labelledby="featured-title">

@@ -57,7 +57,7 @@ export const menuItems = [
     priceCents: 1300,
     dietary: ['vegan', 'vegetarian'],
     allergens: ['sesame'],
-    featured: false,
+    featured: true,
     available: true,
     image: 'falafel',
   },
@@ -327,12 +327,26 @@ export const menuItems = [
   },
 ]
 
+/** Explicit home Featured grid order (last slot = bottom right). */
+export const HOME_FEATURED_IDS = [
+  'acid-trip-hummus',
+  'loud-bird',
+  'midnight-lamb',
+  'green-room-fries',
+  'lime-after-lime',
+  'hot-mic-falafel',
+]
+
 export function getMenuItemById(id) {
   return menuItems.find((item) => item.id === id) ?? null
 }
 
 export function getFeaturedItems(limit = 4) {
   return menuItems.filter((item) => item.featured).slice(0, limit)
+}
+
+export function getHomeFeaturedItems() {
+  return HOME_FEATURED_IDS.map((id) => getMenuItemById(id)).filter(Boolean)
 }
 
 export function getItemsByCategory(categoryId) {
